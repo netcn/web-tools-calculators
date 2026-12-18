@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-alt-href="/detect/sensor-device-motion/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','en');document.cookie='ncn_lang=en;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uses DeviceMotion/DeviceOrientation for live tri-axis acceleration, gravity components and tilt (alpha/beta/gamma); supported devices show real-time rotation and tilt.">
+  
+  <title>Device Motion | netcn Tools</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn Tools">
+  <link rel="canonical" href="https://tools.netcn.org/en/detect/sensor-device-motion/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/detect/sensor-device-motion/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/detect/sensor-device-motion/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/detect/sensor-device-motion/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn Tools">
+  <meta property="og:title" content="Device Motion | netcn Tools">
+  <meta property="og:description" content="Uses DeviceMotion/DeviceOrientation for live tri-axis acceleration, gravity components and tilt (alpha/beta/gamma); supported devices show real-time rotation and tilt.">
+  <meta property="og:url" content="https://tools.netcn.org/en/detect/sensor-device-motion/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Device Motion | netcn Tools">
+  <meta name="twitter:description" content="Uses DeviceMotion/DeviceOrientation for live tri-axis acceleration, gravity components and tilt (alpha/beta/gamma); supported devices show real-time rotation and tilt.">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn Tools","url":"https://tools.netcn.org/","inLanguage":"en"},{"@type":"WebApplication","name":"Device Motion | netcn Tools","description":"Uses DeviceMotion/DeviceOrientation for live tri-axis acceleration, gravity components and tilt (alpha/beta/gamma); supported devices show real-time rotation and tilt.","url":"https://tools.netcn.org/en/detect/sensor-device-motion/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/en/en/"},{"@type":"ListItem","position":2,"name":"Diagnostics","item":"https://tools.netcn.org/en/en/detect/"},{"@type":"ListItem","position":3,"name":"Device Motion","item":"https://tools.netcn.org/en/en/detect/sensor-device-motion/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Tapping 'request permission' does nothing on mobile?","acceptedAnswer":{"@type":"Answer","text":"The prompt must come from a user click; tap the button itself—do not call it in advance."}},{"@type":"Question","name":"Gyroscope not detected?","acceptedAnswer":{"@type":"Answer","text":"Needs HTTPS and user permission (iOS); desktops usually lack inertial sensors."}},{"@type":"Question","name":"Shake not working?","acceptedAnswer":{"@type":"Answer","text":"Needs a user gesture (some browsers) + HTTPS + permission; small amplitude undetected."}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn site navigation">
+  <a class="nc-brand" href="/en/" aria-label="Back to home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Tools</span></a>
+  <nav class="nc-sw" aria-label="netcn sites"><a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a></nav>
+  <form class="nc-search has-icon" action="/en/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="Search tools..." aria-label="Search">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/en/about/">About</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to Chinese">ZH</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="Tool categories"><div class="nc-subnav-inner">
+<a href="/en/money/">Money</a><a href="/en/time/">Time</a><a href="/en/body/">Body</a><a href="/en/units/">Measure</a><a href="/en/sizes/">Sizes</a><a href="/en/text/">Text</a><a href="/en/files/">Files</a><a href="/en/life/">Life</a><a href="/en/study/">Study</a><a href="/en/fun/">Fun</a><a href="/en/detect/" aria-current="page">Diagnostics</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="/en/">Home</a><span class="sep">/</span><a href="/en/detect/">Diagnostics</a><span class="sep">/</span><span>Device Motion</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">DIAGNOSTIC</p>
+  <h1>Device Motion</h1>
+  <p class="lead">Uses DeviceMotion/DeviceOrientation for live tri-axis acceleration, gravity components and tilt (alpha/beta/gamma); supported devices show real-time rotation and tilt.</p>
+  <div class="meta-row"><span class="chip">Local detection</span><span class="chip">No upload</span><span class="chip">Updated 2026-12-07</span></div>
+</header>
+<div class="calc-warning">Privacy note: when you click to run a test, your browser contacts third-party services directly (which may include Cloudflare, Google, ipapi.co, Baidu and GitHub) and may transmit your IP address, queried domain or test traffic. Speed tests consume data and results depend on your current network; for reference only. See Section 11 of the netcn legal page for the full recipient list.</div>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-detect-tool="sensor-device-motion">
+  <div class="card-kicker">DIAGNOSTIC</div>
+  <h2>Gyroscope and accelerometer</h2>
+  <div class="text-actions"><button class="btn btn-primary" id="smStart" type="button">Start reading</button><button class="btn" id="smStop" type="button">Stop</button></div>
+  <div class="calc-error" id="smError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-stats">
+      <div><span>Acceleration X</span><strong id="smAccX">—</strong></div>
+      <div><span>Acceleration Y</span><strong id="smAccY">—</strong></div>
+      <div><span>Acceleration Z</span><strong id="smAccZ">—</strong></div>
+      <div><span>Orientation alpha</span><strong id="smAlpha">—</strong></div>
+      <div><span>Orientation beta</span><strong id="smBeta">—</strong></div>
+      <div><span>Orientation gamma</span><strong id="smGamma">—</strong></div>
+    </div>
+  </div>
+  <p class="small">iOS 13+ needs a button tap for permission; desktops have no sensors and will report unsupported.</p>
+  <script type="application/json" id="detect-config">{"tool":"sensor-device-motion"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">NOTES</div><h2>Good to know</h2><p>iOS 13+ requires a user-gesture permission prompt; desktops have no sensors and will report unsupported.</p></section><section class="card card-pad"><div class="card-kicker">SOURCES</div><h2>Data basis</h2><ul class="source-list"><li>W3C DeviceMotion &amp; DeviceOrientation</li><li>MDN: DeviceMotionEvent</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">HOW IT WORKS</div><h2>Good to know</h2><p>iOS 13+ requires a user-gesture permission prompt; desktops have no sensors and will report unsupported.</p></section>
+  <section class="card content-card faq"><div class="card-kicker">FAQ</div><h2>You may also ask</h2><div class="faq"><details open>
+  <summary>Tapping 'request permission' does nothing on mobile?</summary>
+  <p>The prompt must come from a user click; tap the button itself—do not call it in advance.</p>
+</details><details>
+  <summary>Gyroscope not detected?</summary>
+  <p>Needs HTTPS and user permission (iOS); desktops usually lack inertial sensors.</p>
+</details><details>
+  <summary>Shake not working?</summary>
+  <p>Needs a user gesture (some browsers) + HTTPS + permission; small amplitude undetected.</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/en/detect/screen-refresh/"><span>Screen Refresh Rate</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/screen-dead-pixel/"><span>Dead Pixel Test</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/screen-response/"><span>Response Time Test</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/browser-info/"><span>Browser Info</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/browser-features/"><span>Feature Support</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/browser-perf/"><span>Performance Benchmark</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/sensor-light/"><span>Ambient Light Sensor</span><span class="code">DET</span></a><a class="related-link" href="/en/detect/sensor-battery/"><span>Battery Status</span><span class="code">DET</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn sites">
+<a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a>
+  </nav>
+  <span class="nc-foot-note">Content CC BY 4.0 · Code MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">Disclaimer</a>
+  <span class="nc-foot-site">Tools · local processing</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/detect-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

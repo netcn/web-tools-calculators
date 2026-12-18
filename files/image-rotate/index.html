@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/files/image-rotate/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="选择图片后，按 90° 步进旋转或做水平/垂直翻转，实时预览并导出。适合修正手机照片方向、镜像自拍和调整扫描件；所有处理都在浏览器完成。">
+  
+  <title>图片旋转与翻转 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/files/image-rotate/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/files/image-rotate/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/files/image-rotate/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/files/image-rotate/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="图片旋转与翻转 | netcn 工具">
+  <meta property="og:description" content="选择图片后，按 90° 步进旋转或做水平/垂直翻转，实时预览并导出。适合修正手机照片方向、镜像自拍和调整扫描件；所有处理都在浏览器完成。">
+  <meta property="og:url" content="https://tools.netcn.org/files/image-rotate/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="图片旋转与翻转 | netcn 工具">
+  <meta name="twitter:description" content="选择图片后，按 90° 步进旋转或做水平/垂直翻转，实时预览并导出。适合修正手机照片方向、镜像自拍和调整扫描件；所有处理都在浏览器完成。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"图片旋转与翻转 | netcn 工具","description":"选择图片后，按 90° 步进旋转或做水平/垂直翻转，实时预览并导出。适合修正手机照片方向、镜像自拍和调整扫描件；所有处理都在浏览器完成。","url":"https://tools.netcn.org/files/image-rotate/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Files","item":"https://tools.netcn.org/files/"},{"@type":"ListItem","position":3,"name":"图片旋转与翻转","item":"https://tools.netcn.org/files/image-rotate/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"旋转会损失画质吗？","acceptedAnswer":{"@type":"Answer","text":"JPEG 重新编码会有轻微损失；PNG 旋转是无损的。"}},{"@type":"Question","name":"手机照片方向不对怎么办？","acceptedAnswer":{"@type":"Answer","text":"用旋转按钮转正后导出，方向会被写入新文件；也可以先用系统相册修正。"}},{"@type":"Question","name":"翻转和旋转有什么区别？","acceptedAnswer":{"@type":"Answer","text":"旋转改变图片方向但保持内容左右关系；翻转会产生镜像。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/" aria-current="page">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/files/">图片 / PDF</a><span class="sep">/</span><span>图片旋转与翻转</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">文件工具</p>
+  <h1>图片旋转与翻转</h1>
+  <p class="lead">选择图片后，按 90° 步进旋转或做水平/垂直翻转，实时预览并导出。适合修正手机照片方向、镜像自拍和调整扫描件；所有处理都在浏览器完成。</p>
+  <div class="meta-row"><span class="chip">本地处理</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-image-tool="image-rotate">
+  <div class="card-kicker">图片工具</div>
+  <h2>选择图片后开始</h2>
+  <label class="file-drop">
+    <input id="imgFile" type="file" accept="image/*">
+    <span class="file-drop-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 15 3-3 2 2 3-4 2 5"/></svg></span>
+    <strong>选择图片</strong>
+    <span>JPG / PNG / WebP · 文件不上传</span>
+  </label>
+  <div class="img-stage"><canvas id="imgPreview" class="img-preview-canvas"></canvas><p class="calc-note" id="imgMeta">尚未选择图片</p></div>
+  <div class="text-actions"><button class="btn" type="button" data-rotate="270">↺ 90°</button><button class="btn" type="button" data-rotate="90">↻ 90°</button><button class="btn" type="button" data-rotate="180">180°</button><button class="btn" type="button" data-flip="h">水平翻转</button><button class="btn" type="button" data-flip="v">垂直翻转</button><button class="btn" type="button" id="imgReset">重置</button></div><div class="calc-form cols-1"><div class="field"><label for="imgFormat">输出格式</label><div class="input-row"><select id="imgFormat"><option value="jpeg">JPEG</option><option value="png">PNG</option><option value="webp">WebP</option></select></div></div></div>
+  <div class="calc-error" id="imgError" hidden></div>
+  <div class="converter-foot"><div class="formula" id="imgOutMeta">—</div><button class="btn" id="imgDownload" type="button" disabled>下载图片</button></div>
+  <script type="application/json" id="image-config">{"tool":"image-rotate"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>旋转和翻转会重新编码图片，JPEG 可能有轻微画质损失；PNG 可保持无损。手机照片可能带有方向 EXIF，浏览器通常已按 EXIF 显示，导出后方向会被固化。原图不会被修改。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>HTML Canvas API</li><li>EXIF orientation</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么处理</div><h2>使用提示</h2><p>旋转和翻转会重新编码图片，JPEG 可能有轻微画质损失；PNG 可保持无损。手机照片可能带有方向 EXIF，浏览器通常已按 EXIF 显示，导出后方向会被固化。原图不会被修改。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>旋转会损失画质吗？</summary>
+  <p>JPEG 重新编码会有轻微损失；PNG 旋转是无损的。</p>
+</details><details>
+  <summary>手机照片方向不对怎么办？</summary>
+  <p>用旋转按钮转正后导出，方向会被写入新文件；也可以先用系统相册修正。</p>
+</details><details>
+  <summary>翻转和旋转有什么区别？</summary>
+  <p>旋转改变图片方向但保持内容左右关系；翻转会产生镜像。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/files/image-compress/"><span>图片压缩</span><span class="code">IMAGE</span></a><a class="related-link" href="/files/image-convert/"><span>图片格式转换</span><span class="code">IMAGE</span></a><a class="related-link" href="/files/image-resize/"><span>图片缩放</span><span class="code">IMAGE</span></a><a class="related-link" href="/files/image-filter/"><span>图片滤镜</span><span class="code">IMAGE</span></a><a class="related-link" href="/files/image-crop/"><span>图片裁剪</span><span class="code">IMAGE</span></a><a class="related-link" href="/files/image-watermark/"><span>图片加水印</span><span class="code">IMAGE</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/image-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

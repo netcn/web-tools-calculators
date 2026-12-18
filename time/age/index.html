@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/time/age/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="按出生日期和指定日期计算周岁：满一年才算一岁，再细分到月和天。同时给出总天数、下次生日和距离下次生日的天数，适合填表、生日提醒和简单排期。">
+  
+  <title>年龄计算 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/time/age/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/time/age/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/time/age/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/time/age/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="年龄计算 | netcn 工具">
+  <meta property="og:description" content="按出生日期和指定日期计算周岁：满一年才算一岁，再细分到月和天。同时给出总天数、下次生日和距离下次生日的天数，适合填表、生日提醒和简单排期。">
+  <meta property="og:url" content="https://tools.netcn.org/time/age/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="年龄计算 | netcn 工具">
+  <meta name="twitter:description" content="按出生日期和指定日期计算周岁：满一年才算一岁，再细分到月和天。同时给出总天数、下次生日和距离下次生日的天数，适合填表、生日提醒和简单排期。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"年龄计算 | netcn 工具","description":"按出生日期和指定日期计算周岁：满一年才算一岁，再细分到月和天。同时给出总天数、下次生日和距离下次生日的天数，适合填表、生日提醒和简单排期。","url":"https://tools.netcn.org/time/age/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Time","item":"https://tools.netcn.org/time/"},{"@type":"ListItem","position":3,"name":"年龄计算","item":"https://tools.netcn.org/time/age/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"周岁是怎么算的？","acceptedAnswer":{"@type":"Answer","text":"过完一个完整生日才算长一岁。例如 2000 年 5 月 10 日出生，到 2026 年 5 月 9 日仍是 25 周岁。"}},{"@type":"Question","name":"2 月 29 日出生怎么过生日？","acceptedAnswer":{"@type":"Answer","text":"非闰年通常按 2 月 28 日或 3 月 1 日处理，不同机构规则不同；本工具在非闰年按 2 月 28 日计算。"}},{"@type":"Question","name":"虚岁和周岁差多少？","acceptedAnswer":{"@type":"Answer","text":"虚岁出生即一岁，每逢农历新年加一岁，可能比周岁大 1–2 岁；本工具不计算虚岁。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/" aria-current="page">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/time/">算时间</a><span class="sep">/</span><span>年龄计算</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">日期时间</p>
+  <h1>年龄计算</h1>
+  <p class="lead">按出生日期和指定日期计算周岁：满一年才算一岁，再细分到月和天。同时给出总天数、下次生日和距离下次生日的天数，适合填表、生日提醒和简单排期。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-time-tool="age">
+  <div class="card-kicker">计算器</div>
+  <h2>按出生日期算年龄</h2>
+  <div class="calc-form cols-2">
+    <div class="field"><label for="birthDate">出生日期</label><div class="input-row"><input id="birthDate" type="date"></div></div>
+    <div class="field"><label for="asOfDate">计算到哪一天</label><div class="input-row"><input id="asOfDate" type="date"></div></div>
+  </div>
+  <div class="calc-error" id="ageError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big is-text"><strong id="ageText">—</strong></div>
+    <div class="calc-stats">
+      <div><span>总天数</span><strong id="ageDays">—</strong></div>
+      <div><span>总周数</span><strong id="ageWeeks">—</strong></div>
+      <div><span>下次生日</span><strong id="nextBirthday">—</strong></div>
+      <div><span>距离下次生日</span><strong id="birthdayIn">—</strong></div>
+      <div><span>出生星期</span><strong id="birthWeekday">—</strong></div>
+    </div>
+  </div>
+  <script type="application/json" id="time-config">{"tool":"age"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>这里算的是国际通行的“周岁”，不是中国传统虚岁。2 月 29 日出生的人，在非闰年按 2 月 28 日计算下次生日。年龄结果只作日常参考，法律、医疗和保险场景应以证件和机构规则为准。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>Gregorian calendar</li><li>common age calculation conventions</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么用</div><h2>怎么看结果</h2><p>这里算的是国际通行的“周岁”，不是中国传统虚岁。2 月 29 日出生的人，在非闰年按 2 月 28 日计算下次生日。年龄结果只作日常参考，法律、医疗和保险场景应以证件和机构规则为准。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>周岁是怎么算的？</summary>
+  <p>过完一个完整生日才算长一岁。例如 2000 年 5 月 10 日出生，到 2026 年 5 月 9 日仍是 25 周岁。</p>
+</details><details>
+  <summary>2 月 29 日出生怎么过生日？</summary>
+  <p>非闰年通常按 2 月 28 日或 3 月 1 日处理，不同机构规则不同；本工具在非闰年按 2 月 28 日计算。</p>
+</details><details>
+  <summary>虚岁和周岁差多少？</summary>
+  <p>虚岁出生即一岁，每逢农历新年加一岁，可能比周岁大 1–2 岁；本工具不计算虚岁。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/time/date-diff/"><span>日期间隔</span><span class="code">TIME</span></a><a class="related-link" href="/time/timezone/"><span>时区换算</span><span class="code">TIME</span></a><a class="related-link" href="/time/meeting/"><span>会议时间</span><span class="code">TIME</span></a><a class="related-link" href="/time/countdown/"><span>倒计时</span><span class="code">TIME</span></a><a class="related-link" href="/time/timestamp/"><span>Unix 时间戳</span><span class="code">TIME</span></a><a class="related-link" href="/time/week/"><span>周数计算</span><span class="code">TIME</span></a><a class="related-link" href="/time/day-of-year/"><span>一年第几天</span><span class="code">TIME</span></a><a class="related-link" href="/time/date-add/"><span>日期加减</span><span class="code">TIME</span></a><a class="related-link" href="/time/duration/"><span>时间间隔</span><span class="code">TIME</span></a><a class="related-link" href="/time/lunar-calendar/"><span>农历/节气</span><span class="code">TIME</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/time-core.js?v=20261218a2"></script>
+<script src="/assets/time.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

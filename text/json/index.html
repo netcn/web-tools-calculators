@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/text/json/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="粘贴 JSON，选择 2 或 4 空格缩进进行格式化，也可以压缩成一行或只做语法校验。解析失败时会指出错误位置附近的文本；所有处理都在浏览器完成，数据不会上传。">
+  
+  <title>JSON 格式化 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/text/json/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/text/json/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/text/json/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/text/json/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="JSON 格式化 | netcn 工具">
+  <meta property="og:description" content="粘贴 JSON，选择 2 或 4 空格缩进进行格式化，也可以压缩成一行或只做语法校验。解析失败时会指出错误位置附近的文本；所有处理都在浏览器完成，数据不会上传。">
+  <meta property="og:url" content="https://tools.netcn.org/text/json/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="JSON 格式化 | netcn 工具">
+  <meta name="twitter:description" content="粘贴 JSON，选择 2 或 4 空格缩进进行格式化，也可以压缩成一行或只做语法校验。解析失败时会指出错误位置附近的文本；所有处理都在浏览器完成，数据不会上传。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"JSON 格式化 | netcn 工具","description":"粘贴 JSON，选择 2 或 4 空格缩进进行格式化，也可以压缩成一行或只做语法校验。解析失败时会指出错误位置附近的文本；所有处理都在浏览器完成，数据不会上传。","url":"https://tools.netcn.org/text/json/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Text","item":"https://tools.netcn.org/text/"},{"@type":"ListItem","position":3,"name":"JSON 格式化","item":"https://tools.netcn.org/text/json/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么提示 JSON 无效？","acceptedAnswer":{"@type":"Answer","text":"常见原因包括尾随逗号、单引号、注释、未加引号的键或字符串里的换行；按提示位置检查。"}},{"@type":"Question","name":"格式化和压缩会改数据吗？","acceptedAnswer":{"@type":"Answer","text":"不会改变值和类型，只改变空白和缩进；数字精度以 JavaScript 解析结果为准。"}},{"@type":"Question","name":"数据会上传吗？","acceptedAnswer":{"@type":"Answer","text":"不会。解析、格式化和压缩都在本地浏览器完成。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/" aria-current="page">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/text/">处理文字</a><span class="sep">/</span><span>JSON 格式化</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">文本工具</p>
+  <h1>JSON 格式化</h1>
+  <p class="lead">粘贴 JSON，选择 2 或 4 空格缩进进行格式化，也可以压缩成一行或只做语法校验。解析失败时会指出错误位置附近的文本；所有处理都在浏览器完成，数据不会上传。</p>
+  <div class="meta-row"><span class="chip">本地处理</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-text-tool="json">
+  <div class="card-kicker">文本工具</div>
+  <h2>JSON 格式化与校验</h2>
+  <div class="field"><label for="jsonInput">JSON 输入</label><textarea id="jsonInput" class="text-area code" rows="9" placeholder='{"name":"netcn","tools":35}'></textarea></div>
+  <div class="text-actions">
+    <button class="btn btn-primary" type="button" data-json="format">格式化</button>
+    <button class="btn" type="button" data-json="minify">压缩</button>
+    <button class="btn" type="button" data-json="validate">只校验</button>
+    <select id="jsonIndent" class="text-select" aria-label="缩进"><option value="2">2 空格</option><option value="4">4 空格</option></select>
+  </div>
+  <div class="calc-error" id="jsonError" hidden></div>
+  <pre id="jsonOutput" class="code-area" aria-live="polite"></pre>
+  <div class="converter-foot"><button class="btn" id="jsonCopy" type="button">复制结果</button></div>
+  <script type="application/json" id="text-config">{"tool":"json"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>JSON 标准不允许注释、尾随逗号和单引号；如果数据来自 JavaScript 对象，需要先改成合法 JSON。格式化不会改变数据内容，但会改变键的顺序显示（按解析后的对象顺序）。超大文件可能受浏览器内存限制。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>RFC 8259 JSON</li><li>ECMAScript JSON.parse/stringify</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么用</div><h2>使用提示</h2><p>JSON 标准不允许注释、尾随逗号和单引号；如果数据来自 JavaScript 对象，需要先改成合法 JSON。格式化不会改变数据内容，但会改变键的顺序显示（按解析后的对象顺序）。超大文件可能受浏览器内存限制。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>为什么提示 JSON 无效？</summary>
+  <p>常见原因包括尾随逗号、单引号、注释、未加引号的键或字符串里的换行；按提示位置检查。</p>
+</details><details>
+  <summary>格式化和压缩会改数据吗？</summary>
+  <p>不会改变值和类型，只改变空白和缩进；数字精度以 JavaScript 解析结果为准。</p>
+</details><details>
+  <summary>数据会上传吗？</summary>
+  <p>不会。解析、格式化和压缩都在本地浏览器完成。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/text/word-count/"><span>字数统计</span><span class="code">TEXT</span></a><a class="related-link" href="/text/case/"><span>大小写转换</span><span class="code">TEXT</span></a><a class="related-link" href="/text/json-csv/"><span>JSON 与 CSV 互转</span><span class="code">TEXT</span></a><a class="related-link" href="/text/base64/"><span>Base64 编解码</span><span class="code">TEXT</span></a><a class="related-link" href="/text/url/"><span>URL 编解码</span><span class="code">TEXT</span></a><a class="related-link" href="/text/hash/"><span>哈希计算</span><span class="code">TEXT</span></a><a class="related-link" href="/text/uuid/"><span>UUID 生成</span><span class="code">TEXT</span></a><a class="related-link" href="/text/regex/"><span>正则测试</span><span class="code">TEXT</span></a><a class="related-link" href="/text/diff/"><span>文本对比</span><span class="code">TEXT</span></a><a class="related-link" href="/text/dedupe/"><span>去除重复行</span><span class="code">TEXT</span></a><a class="related-link" href="/text/sort/"><span>文本排序</span><span class="code">TEXT</span></a><a class="related-link" href="/text/trim/"><span>整理空白</span><span class="code">TEXT</span></a><a class="related-link" href="/text/reverse/"><span>文本反转</span><span class="code">TEXT</span></a><a class="related-link" href="/text/slug/"><span>URL Slug 生成</span><span class="code">TEXT</span></a><a class="related-link" href="/text/lorem/"><span>Lorem Ipsum</span><span class="code">TEXT</span></a><a class="related-link" href="/text/password/"><span>密码生成</span><span class="code">TEXT</span></a><a class="related-link" href="/text/password-strength/"><span>密码强度</span><span class="code">TEXT</span></a><a class="related-link" href="/text/roman/"><span>罗马数字</span><span class="code">TEXT</span></a><a class="related-link" href="/text/morse/"><span>摩斯电码</span><span class="code">TEXT</span></a><a class="related-link" href="/text/qr-code/"><span>二维码生成</span><span class="code">TEXT</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/text-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

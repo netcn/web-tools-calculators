@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/text/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。">
+  
+  <title>处理文字 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/text/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/text/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/text/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/text/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="处理文字 | netcn 工具">
+  <meta property="og:description" content="字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。">
+  <meta property="og:url" content="https://tools.netcn.org/text/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="处理文字 | netcn 工具">
+  <meta name="twitter:description" content="字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/" aria-current="page">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><span>处理文字</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">场景</p>
+  <h1>处理文字</h1>
+  <p class="lead">字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。</p>
+  <div class="meta-row"><span class="chip">21 可用</span><span class="chip">本地计算</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="tool-grid"><a class="tool-card" href="/text/word-count/">
+  <h3>字数统计</h3><p>统计中英文字数、字符数、行数和阅读时长。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/case/">
+  <h3>大小写转换</h3><p>英文大写、小写、标题格式和句首大写转换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/json/">
+  <h3>JSON 格式化</h3><p>JSON 格式化、压缩和语法校验，全部在本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/json-csv/">
+  <h3>JSON 与 CSV 互转</h3><p>在 JSON 对象数组和 CSV 表格之间双向转换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/base64/">
+  <h3>Base64 编解码</h3><p>UTF-8 文本与 Base64 字符串互转，本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/url/">
+  <h3>URL 编解码</h3><p>对 URL 参数和文本做百分号编码或解码。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/hash/">
+  <h3>哈希计算</h3><p>计算文本的 SHA-1/SHA-256/SHA-384/SHA-512 摘要。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/uuid/">
+  <h3>UUID 生成</h3><p>批量生成随机 UUID v4，可复制或下载。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/regex/">
+  <h3>正则测试</h3><p>测试 JavaScript 正则表达式并高亮匹配结果。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/diff/">
+  <h3>文本对比</h3><p>逐行比较两段文本，标出新增、删除和相同行。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/dedupe/">
+  <h3>去除重复行</h3><p>删除文本中的重复行，保留首次出现。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/sort/">
+  <h3>文本排序</h3><p>按字母、数字、长度或倒序排列文本行。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/trim/">
+  <h3>整理空白</h3><p>删除行首尾空格、空行和多余空格。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/reverse/">
+  <h3>文本反转</h3><p>反转字符、单词或行顺序。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/slug/">
+  <h3>URL Slug 生成</h3><p>把标题转成小写、连字符分隔的 URL slug。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/lorem/">
+  <h3>Lorem Ipsum</h3><p>生成 Lorem Ipsum 占位文本，用于排版测试。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/password/">
+  <h3>密码生成</h3><p>生成指定长度和字符集的随机密码。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/password-strength/">
+  <h3>密码强度</h3><p>估算密码熵和暴力破解时间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/roman/">
+  <h3>罗马数字</h3><p>阿拉伯数字与罗马数字互转。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/morse/">
+  <h3>摩斯电码</h3><p>英文和数字与摩斯电码互转。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/qr-code/">
+  <h3>二维码生成</h3><p>本地生成二维码，PNG/SVG 下载；jsQR 自解码验证。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+
+
+
+<section class="card content-card" style="margin-top:18px">
+  <div class="card-kicker">相关</div>
+  <h2>其他分类</h2>
+  <div class="related-grid"><a class="related-link" href="/money/"><span>算钱</span><span class="code">HUB</span></a><a class="related-link" href="/time/"><span>算时间</span><span class="code">HUB</span></a><a class="related-link" href="/body/"><span>算身体</span><span class="code">HUB</span></a><a class="related-link" href="/units/"><span>算尺寸 / 单位</span><span class="code">HUB</span></a></div>
+</section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

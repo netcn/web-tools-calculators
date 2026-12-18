@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e7490">
+<title>离线 · Offline | netcn 工具</title>
+<meta name="description" content="当前处于离线状态：已缓存的 netcn 工具箱页面仍可使用，联网后刷新即可恢复在线工具。">
+<link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+<link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+<link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+<script src="/shell/shell.js?v=20261218a2"></script>
+<style>
+/* 离线页专用卡片（只在本页生效；不依赖网络与 tools.js） */
+.offline-wrap { max-width: 620px; margin: 34px auto 40px; padding: 0 16px; }
+.offline-card { background: var(--ui-card, var(--card)); border: 1px solid var(--ui-line, var(--line)); border-radius: 20px; padding: 34px 30px; box-shadow: 0 18px 50px rgba(11,20,22,.08); }
+.offline-card .badge { display: inline-flex; align-items: center; gap: 8px; color: var(--teal, #0e7490); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.offline-card .badge img { width: 28px; height: 28px; border-radius: 8px; }
+.offline-card h1 { font-size: 28px; line-height: 1.25; margin: 18px 0 10px; }
+.offline-card p { margin: 0 0 14px; color: var(--ui-muted, var(--muted)); font-size: 16px; line-height: 1.7; }
+.offline-card .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.offline-card .actions a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 11px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; }
+.offline-card .actions a.primary { background: var(--teal); border-color: var(--teal); color: #fff; }
+.offline-card .small { font-size: 13px; margin-top: 16px; }
+@media (max-width: 520px) { .offline-wrap { margin-top: 18px; padding: 0 12px; } .offline-card { padding: 24px 20px; border-radius: 16px; } .offline-card h1 { font-size: 24px; } }
+</style>
+</head>
+<body class="tools-page" data-title-zh="离线 · netcn 工具" data-title-en="Offline · netcn Tools">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main" class="offline-wrap">
+  <section class="offline-card">
+    <span class="badge"><img src="/assets/icon-192.png" alt="">netcn tools</span>
+    <h1>现在处于离线状态<br>You are offline</h1>
+    <p>网络恢复后刷新即可继续。已缓存的计算器仍可打开；汇率需要联网，离线时会明确显示数据获取失败。</p>
+    <p>Refresh when you are back online. Cached calculators still work; exchange rates need the network and will show a visible failure while offline.</p>
+    <div class="actions"><a class="primary" href="/">返回首页 · Home</a><a href="/en/">English</a></div>
+    <p class="small">netcn 工具 · 本地计算，文件不上传 / Local processing, no file uploads.</p>
+  </section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+</body>
+</html>

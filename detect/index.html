@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/detect/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="屏幕、浏览器、传感器与网络检测：刷新率、坏点、功能支持、性能基准，全部本地运行。">
+  
+  <title>检测 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/detect/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/detect/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/detect/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/detect/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="检测 | netcn 工具">
+  <meta property="og:description" content="屏幕、浏览器、传感器与网络检测：刷新率、坏点、功能支持、性能基准，全部本地运行。">
+  <meta property="og:url" content="https://tools.netcn.org/detect/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="检测 | netcn 工具">
+  <meta name="twitter:description" content="屏幕、浏览器、传感器与网络检测：刷新率、坏点、功能支持、性能基准，全部本地运行。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/" aria-current="page">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><span>检测</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">场景</p>
+  <h1>检测</h1>
+  <p class="lead">屏幕、浏览器、传感器与网络检测：刷新率、坏点、功能支持、性能基准，全部本地运行。</p>
+  <div class="meta-row"><span class="chip">23 可用</span><span class="chip">本地计算</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="tool-grid"><a class="tool-card" href="/detect/screen-refresh/">
+  <h3>屏幕刷新率</h3><p>用 requestAnimationFrame 实测当前屏幕刷新率（Hz）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/screen-dead-pixel/">
+  <h3>坏点检测</h3><p>纯色全屏检查屏幕坏点、亮点与暗点。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/screen-response/">
+  <h3>响应时间测试</h3><p>滚动条纹测屏幕响应时间（视觉估测拖影程度）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-info/">
+  <h3>浏览器信息</h3><p>查看浏览器、内核、操作系统、语言、屏幕与硬件并发数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-features/">
+  <h3>功能支持检测</h3><p>检测 WebGL/WebGPU/WebRTC/Service Worker 等关键 API 支持情况。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-perf/">
+  <h3>性能基准</h3><p>轻量 JS 基准：整数/浮点运算、字符串、数组操作耗时对比。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-light/">
+  <h3>环境光传感器</h3><p>读取设备环境光传感器照度（lux），支持的设备实时显示。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-device-motion/">
+  <h3>陀螺仪/加速度计</h3><p>读取设备陀螺仪与加速度计数据（倾角、旋转、加速度）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-battery/">
+  <h3>电池状态</h3><p>读取电池电量、充电状态与估计时长（Battery Status API）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-network/">
+  <h3>网络状态</h3><p>显示在线状态、连接类型与下行估算（Network Information API）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/screen-dpi/">
+  <h3>屏幕 DPI</h3><p>计算屏幕物理 DPI/PPI（需要输入屏幕物理尺寸）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-storage/">
+  <h3>存储配额</h3><p>查看浏览器存储配额与已用空间（StorageManager.estimate）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-ping/">
+  <h3>网络延迟测试</h3><p>对公开端点发请求测网络延迟（失败显式降级）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-dns/">
+  <h3>DNS 解析测试</h3><p>用 DNS-over-HTTPS 公开接口测域名解析。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-ipv/">
+  <h3>IP 与连接信息</h3><p>查询公网 IP、连接类型与运营商信息（公开 API）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-https/">
+  <h3>HTTPS 与证书信息</h3><p>查看当前页面的 HTTPS 状态与证书信息。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-speed/">
+  <h3>下载速度测试</h3><p>下载公开测试文件测下载速度（失败显式降级）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-webrtc/">
+  <h3>WebRTC 泄露检测</h3><p>检测 WebRTC 是否暴露本机/内网 IP。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-connectivity/">
+  <h3>连通性检测</h3><p>检测多个公开端点连通性，汇总网络可达性。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-frame-rate/">
+  <h3>帧率监测</h3><p>实时监测页面渲染帧率（FPS）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-memory/">
+  <h3>内存使用</h3><p>监测 JS 堆内存使用（Chrome/Edge 支持时）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-long-task/">
+  <h3>长任务监测</h3><p>监测超过 50ms 的长任务（PerformanceObserver）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-nav-timing/">
+  <h3>页面加载计时</h3><p>显示页面导航计时（DNS/TCP/首字节/渲染完成）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+
+
+
+<section class="card content-card" style="margin-top:18px">
+  <div class="card-kicker">相关</div>
+  <h2>其他分类</h2>
+  <div class="related-grid"><a class="related-link" href="/money/"><span>算钱</span><span class="code">HUB</span></a><a class="related-link" href="/time/"><span>算时间</span><span class="code">HUB</span></a><a class="related-link" href="/body/"><span>算身体</span><span class="code">HUB</span></a><a class="related-link" href="/units/"><span>算尺寸 / 单位</span><span class="code">HUB</span></a></div>
+</section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

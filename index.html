@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="度量衡、尺寸、汇率与日常工具。计算在浏览器完成，文件不上传。">
+  
+  <title>netcn 工具 · 度量衡、尺寸与日常计算</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="netcn 工具 · 度量衡、尺寸与日常计算">
+  <meta property="og:description" content="度量衡、尺寸、汇率与日常工具。计算在浏览器完成，文件不上传。">
+  <meta property="og:url" content="https://tools.netcn.org/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="netcn 工具 · 度量衡、尺寸与日常计算">
+  <meta name="twitter:description" content="度量衡、尺寸、汇率与日常工具。计算在浏览器完成，文件不上传。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"算钱","url":"https://tools.netcn.org/money/"},{"@type":"ListItem","position":2,"name":"算时间","url":"https://tools.netcn.org/time/"},{"@type":"ListItem","position":3,"name":"算身体","url":"https://tools.netcn.org/body/"},{"@type":"ListItem","position":4,"name":"算尺寸 / 单位","url":"https://tools.netcn.org/units/"},{"@type":"ListItem","position":5,"name":"处理文字","url":"https://tools.netcn.org/text/"},{"@type":"ListItem","position":6,"name":"处理图片 / PDF / 文件","url":"https://tools.netcn.org/files/"},{"@type":"ListItem","position":7,"name":"生活 / 家居 / 烹饪","url":"https://tools.netcn.org/life/"},{"@type":"ListItem","position":8,"name":"学习 / 办公 / 开发","url":"https://tools.netcn.org/study/"},{"@type":"ListItem","position":9,"name":"趣味 / 随机","url":"https://tools.netcn.org/fun/"},{"@type":"ListItem","position":10,"name":"检测","url":"https://tools.netcn.org/detect/"}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<section class="hero">
+  <div class="hero-copy reveal">
+    <p class="kicker">NETCN TOOLS · 日常工具</p>
+    <h1>算得准，<br><span class="accent">比得清。</span></h1>
+    <p class="lead">度量衡、尺寸、汇率和日常计算。所有计算在浏览器完成，文件不上传；重要网络数据失败时会直接提示，不伪造快照。</p>
+    <form class="search-box" action="/search/" method="get" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input type="search" name="q" autocomplete="off" placeholder="搜索工具，如 英寸、鞋码、USD…" aria-label="搜索工具">
+      <button class="search-go" type="submit">搜索</button>
+    </form>
+    <p class="search-hint">试试：英寸、鞋码、美元、BMI、PDF、百分比。</p>
+  </div>
+  <div class="hero-visual reveal d1" aria-hidden="true"><div class="sample-card"><div class="sample-top"><span>长度 · 示例</span><span class="dot"></span></div><div class="sample-conversion"><span class="sample-value">12</span><span class="sample-unit">in</span><span class="sample-arrow">→</span><span class="sample-value">30.48</span><span class="sample-unit">cm</span></div><p class="sample-note">1 英寸 = 2.54 厘米 · 精确换算</p><div class="ruler"></div></div></div>
+</section>
+<div class="stats-strip reveal d2"><div class="stat"><strong>172</strong><span>个可用工具</span></div><div class="stat"><strong>10</strong><span>个场景分类</span></div><div class="stat"><strong>0</strong><span>文件上传</span></div><div class="stat"><strong>100%</strong><span>本地计算</span></div></div>
+<section class="section"><div class="section-head"><div><p class="kicker">从这里开始</p><h2>你现在要解决什么？</h2></div><p>按场景选。每个 Hub 把同一类问题下最常用的工具放在一起。</p></div><div class="cat-grid"><a class="cat-card" href="/money/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 9.5h6M9 12h6M12 8v8"/></svg></span><span class="badge live">可用</span></div>
+  <h3>算钱</h3><p>汇率、汇率表、旅行预算、贷款、复利、折扣、单位价格、通胀、ROI、APR、首付与还款。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/time/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="badge live">可用</span></div>
+  <h3>算时间</h3><p>日期差、年龄、倒计时、时区、会议、时间戳和工作日。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/body/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.2-7-9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7 3.8c0 5-7 9.2-7 9.2Z"/><path d="M8 12h2l1-2 1.5 4L14 12h2"/></svg></span><span class="badge live">可用</span></div>
+  <h3>算身体</h3><p>BMI、基础代谢、体脂、孕期、配速、饮水、睡眠、宏量营养、1RM、理想体重和腰臀比。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/units/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 7v3M11 7v5M15 7v3M19 7v5"/></svg></span><span class="badge live">可用</span></div>
+  <h3>算尺寸 / 单位</h3><p>长度、面积、体积、重量、温度、速度、压力、能量、功率、油耗、时间和数据存储，以及鞋码、服装、纸张、电视、戒指、床垫、照片和行李箱尺寸。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/text/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h12M4 14h16M4 18h9"/></svg></span><span class="badge live">可用</span></div>
+  <h3>处理文字</h3><p>字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/files/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 15 3-3 2 2 3-4 2 5"/></svg></span><span class="badge live">可用</span></div>
+  <h3>处理图片 / PDF / 文件</h3><p>图片压缩、格式转换、缩放、旋转、滤镜，以及 PDF 合并、拆分、旋转、删除页面和图片转 PDF。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/life/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-7 9 7"/><path d="M5 10v9h14v-9"/><path d="M9 19v-5h6v5"/></svg></span><span class="badge live">可用</span></div>
+  <h3>生活 / 家居 / 烹饪</h3><p>涂料、瓷砖、壁纸、地板、电费、油耗、食谱缩放、烤箱温度、咖啡比例、空调、窗帘、地毯、泳池和混凝土。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/study/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c2 1 3 2 5 2s3-1 5-2v-5"/></svg></span><span class="badge live">可用</span></div>
+  <h3>学习 / 办公 / 开发</h3><p>百分比、分数、统计、GPA、进制、科学计数法、二次方程、公约数、排列组合、屏幕/PPI、下载时间、颜色和开发工具。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/fun/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r=".8"/><circle cx="15" cy="9" r=".8"/><circle cx="9" cy="15" r=".8"/><circle cx="15" cy="15" r=".8"/><circle cx="12" cy="12" r=".8"/></svg></span><span class="badge live">可用</span></div>
+  <h3>趣味 / 随机</h3><p>骰子、硬币、随机数、抽签、转盘、星座、生肖、猜拳、魔术八球、彩票概率和生日倒计时。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a><a class="cat-card" href="/detect/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/><path d="M8 11h6M11 8v6"/></svg></span><span class="badge live">可用</span></div>
+  <h3>检测</h3><p>屏幕、浏览器、传感器与网络检测：刷新率、坏点、功能支持、性能基准，全部本地运行。</p>
+  <div class="cat-meta"><span class="badge">已有工具</span></div>
+  <span class="cat-link">进入分类</span>
+</a></div></section>
+<section class="section"><div class="section-head"><div><p class="kicker">热门工具</p><h2>现在就能用</h2></div><p>精选 30 个常用工具；全部工具见上方分类或搜索。</p></div><div class="tool-grid"><a class="tool-card" href="/currency/">
+  <h3>汇率换算</h3><p>10 个常用币种互换，在线参考价，失败即报错。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/length/">
+  <h3>长度换算</h3><p>英寸、厘米、米、英尺、市尺、港尺、台尺等互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/weight/">
+  <h3>重量换算</h3><p>公斤、市斤、台斤、港斤、磅、盎司、英石、吨、克拉互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/temperature/">
+  <h3>温度换算</h3><p>摄氏度、华氏度、开尔文互换，使用精确公式。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/shoes-men/">
+  <h3>男鞋尺码</h3><p>EU、US、UK、JP、CN 男鞋尺码对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/date-diff/">
+  <h3>日期间隔</h3><p>计算两个日期之间的天数、周数、月数和工作日。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/timezone/">
+  <h3>时区换算</h3><p>在两个时区之间换算日期和时间，自动处理夏令时。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/countdown/">
+  <h3>倒计时</h3><p>实时倒计时到指定日期时间，也可以查看已经过去多久。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/loan/">
+  <h3>贷款 / 房贷</h3><p>计算月供、总利息和还款计划，支持等额本息与等额本金。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/compound/">
+  <h3>复利 / 存款</h3><p>计算初始存款、每月定投的复利终值和利息。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/discount/">
+  <h3>折扣 / 满减 / AA</h3><p>计算折扣、优惠券后的实付、节省金额和人均分摊。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/tip/">
+  <h3>小费计算</h3><p>按账单金额、小费比例和人数算小费与人均。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/down-payment/">
+  <h3>首付与月供</h3><p>按房价、首付比例、利率和期限计算首付、贷款和月供。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/inflation/">
+  <h3>通胀 / 购买力</h3><p>按年平均通胀率计算未来物价或现在货币的购买力。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/bmi/">
+  <h3>BMI 体重指数</h3><p>按身高体重计算 BMI，并给出中国成人参考范围。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/bmr/">
+  <h3>BMR / TDEE</h3><p>用 Mifflin-St Jeor 公式估算基础代谢和每日总消耗。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/body-fat/">
+  <h3>体脂率估算</h3><p>用美国海军围度公式估算体脂率、脂肪量和瘦体重。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/pregnancy/">
+  <h3>预产期计算</h3><p>按末次月经和周期长度估算预产期、当前孕周和剩余天数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/pace/">
+  <h3>配速计算</h3><p>按距离和时间计算配速、时速和每公里分段。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/sleep/">
+  <h3>睡眠周期</h3><p>按 90 分钟睡眠周期倒推入睡或起床时间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/recipe/">
+  <h3>食谱缩放</h3><p>按份数比例缩放食材用量，保留单位。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/oven/">
+  <h3>烤箱温度</h3><p>在摄氏、华氏、燃气档位和热风炉之间换算烤箱温度。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/paint/">
+  <h3>涂料用量</h3><p>按房间尺寸、涂刷遍数和涂布率估算墙漆用量与桶数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/electricity/">
+  <h3>电费计算</h3><p>按电器功率、使用时长和电价估算耗电与电费。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-compress/">
+  <h3>图片压缩</h3><p>在浏览器本地压缩 JPG、PNG、WebP，可调质量和最大宽度。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-merge/">
+  <h3>PDF 合并</h3><p>在浏览器本地按顺序合并多个 PDF，文件不上传。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-to-pdf/">
+  <h3>图片转 PDF</h3><p>把多张 JPG、PNG、WebP 图片按顺序合成一个 PDF。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/word-count/">
+  <h3>字数统计</h3><p>统计中英文字数、字符数、行数和阅读时长。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/json/">
+  <h3>JSON 格式化</h3><p>JSON 格式化、压缩和语法校验，全部在本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/percentage/">
+  <h3>百分比计算</h3><p>计算百分数、占比和增减幅，三种常用模式。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div></section>
+<section class="section"><div class="section-head"><div><p class="kicker">本地优先</p><h2>计算留在你的设备里</h2></div><p>没有服务器处理、没有文件上传、没有账号。</p></div><div class="local-grid"><div class="local-item"><span class="local-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 15 3-3 2 2 3-4 2 5"/></svg></span><div><h3>浏览器内计算</h3><p>换算、文字和文件工具都在本机运行。</p></div></div><div class="local-item"><span class="local-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 7v3M11 7v5M15 7v3M19 7v5"/></svg></span><div><h3>文件不上传</h3><p>文件不经过网站服务器。</p></div></div><div class="local-item"><span class="local-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 9.5h6M9 12h6M12 8v8"/></svg></span><div><h3>失败可见</h3><p>网络数据失败会明确提示，不用假汇率。</p></div></div></div></section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

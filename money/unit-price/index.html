@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/money/unit-price/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="输入两个商品的价格和数量（同一种单位），工具会算出每单位价格、差价和更划算的选项。适合超市比价、网购凑单和批量采购；数量单位只需保持一致。">
+  
+  <title>单位价格比较 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/money/unit-price/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/money/unit-price/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/money/unit-price/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/money/unit-price/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="单位价格比较 | netcn 工具">
+  <meta property="og:description" content="输入两个商品的价格和数量（同一种单位），工具会算出每单位价格、差价和更划算的选项。适合超市比价、网购凑单和批量采购；数量单位只需保持一致。">
+  <meta property="og:url" content="https://tools.netcn.org/money/unit-price/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="单位价格比较 | netcn 工具">
+  <meta name="twitter:description" content="输入两个商品的价格和数量（同一种单位），工具会算出每单位价格、差价和更划算的选项。适合超市比价、网购凑单和批量采购；数量单位只需保持一致。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"单位价格比较 | netcn 工具","description":"输入两个商品的价格和数量（同一种单位），工具会算出每单位价格、差价和更划算的选项。适合超市比价、网购凑单和批量采购；数量单位只需保持一致。","url":"https://tools.netcn.org/money/unit-price/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"算钱","item":"https://tools.netcn.org/money/"},{"@type":"ListItem","position":3,"name":"单位价格比较","item":"https://tools.netcn.org/money/unit-price/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"单位不同能比较吗？","acceptedAnswer":{"@type":"Answer","text":"不能直接比较。请先统一成克、毫升、片等同一单位。"}},{"@type":"Question","name":"差价百分比怎么算？","acceptedAnswer":{"@type":"Answer","text":"以较贵单价为基准，显示较便宜选项低多少百分比。"}},{"@type":"Question","name":"赠品要算进去吗？","acceptedAnswer":{"@type":"Answer","text":"建议把赠品折算成数量或金额再加入比较，否则会高估实际单价。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/" aria-current="page">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/money/">算钱</a><span class="sep">/</span><span>单位价格比较</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">计算器</p>
+  <h1>单位价格比较</h1>
+  <p class="lead">输入两个商品的价格和数量（同一种单位），工具会算出每单位价格、差价和更划算的选项。适合超市比价、网购凑单和批量采购；数量单位只需保持一致。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="calc-warning">财务提示：结果仅供参考，不构成投资、税务、信贷或财务建议；实际利率、费用、税费与还款安排以银行、税务机关或持牌专业人士为准。</div>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-calc-tool="unit-price">
+  <div class="card-kicker">计算器</div>
+  <h2>哪个更便宜？</h2>
+  <div class="calc-form cols-2">
+    <div class="field"><label for="upPriceA">商品 A 价格</label><div class="input-row"><input id="upPriceA" type="number" inputmode="decimal" min="0" step="any" value="19.9"></div></div>
+    <div class="field"><label for="upQtyA">商品 A 数量（克/毫升/片）</label><div class="input-row"><input id="upQtyA" type="number" inputmode="decimal" min="0" step="any" value="500"></div></div>
+    <div class="field"><label for="upPriceB">商品 B 价格</label><div class="input-row"><input id="upPriceB" type="number" inputmode="decimal" min="0" step="any" value="29.9"></div></div>
+    <div class="field"><label for="upQtyB">商品 B 数量（同单位）</label><div class="input-row"><input id="upQtyB" type="number" inputmode="decimal" min="0" step="any" value="750"></div></div>
+  </div>
+  <div class="calc-error" id="upError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big is-text"><strong id="upCheaper">—</strong></div>
+    <div class="calc-stats">
+      <div><span>A 单位价格</span><strong id="upUnitA">—</strong></div>
+      <div><span>B 单位价格</span><strong id="upUnitB">—</strong></div>
+      <div><span>便宜多少</span><strong id="upDiff">—</strong></div>
+    </div>
+  </div>
+  <script type="application/json" id="calc-config">{"tool":"unit-price"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>比较时要确认单位一致，例如都是每克、每毫升或每片；大包装不一定更便宜，还要考虑保质期、储存和浪费。价格相同但赠品不同，可把赠品折算进数量再比较。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>unit price definition</li><li>consumer price comparison conventions</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么算</div><h2>使用提示</h2><p>比较时要确认单位一致，例如都是每克、每毫升或每片；大包装不一定更便宜，还要考虑保质期、储存和浪费。价格相同但赠品不同，可把赠品折算进数量再比较。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>单位不同能比较吗？</summary>
+  <p>不能直接比较。请先统一成克、毫升、片等同一单位。</p>
+</details><details>
+  <summary>差价百分比怎么算？</summary>
+  <p>以较贵单价为基准，显示较便宜选项低多少百分比。</p>
+</details><details>
+  <summary>赠品要算进去吗？</summary>
+  <p>建议把赠品折算成数量或金额再加入比较，否则会高估实际单价。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/money/loan/"><span>贷款 / 房贷</span><span class="code">CALC</span></a><a class="related-link" href="/money/compound/"><span>复利 / 存款</span><span class="code">CALC</span></a><a class="related-link" href="/money/discount/"><span>折扣 / 满减 / AA</span><span class="code">CALC</span></a><a class="related-link" href="/money/tip/"><span>小费计算</span><span class="code">CALC</span></a><a class="related-link" href="/money/tax/"><span>含税 / 不含税</span><span class="code">CALC</span></a><a class="related-link" href="/money/savings-goal/"><span>存款目标</span><span class="code">CALC</span></a><a class="related-link" href="/money/installment/"><span>分期付款</span><span class="code">CALC</span></a><a class="related-link" href="/money/cagr/"><span>年复合增长率</span><span class="code">CALC</span></a><a class="related-link" href="/money/inflation/"><span>通胀 / 购买力</span><span class="code">CALC</span></a><a class="related-link" href="/money/roi/"><span>ROI 投资回报率</span><span class="code">CALC</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/calc-core.js?v=20261218a2"></script>
+<script src="/assets/calc-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

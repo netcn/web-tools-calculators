@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/study/permutation/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="输入总数 n 和选取数 r，计算排列数 P(n,r)、组合数 C(n,r) 以及 n! 和 r!。适合概率、统计和抽奖问题；有重复元素或分组限制时需要另用公式。">
+  
+  <title>排列组合 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/study/permutation/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/study/permutation/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/study/permutation/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/study/permutation/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="排列组合 | netcn 工具">
+  <meta property="og:description" content="输入总数 n 和选取数 r，计算排列数 P(n,r)、组合数 C(n,r) 以及 n! 和 r!。适合概率、统计和抽奖问题；有重复元素或分组限制时需要另用公式。">
+  <meta property="og:url" content="https://tools.netcn.org/study/permutation/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="排列组合 | netcn 工具">
+  <meta name="twitter:description" content="输入总数 n 和选取数 r，计算排列数 P(n,r)、组合数 C(n,r) 以及 n! 和 r!。适合概率、统计和抽奖问题；有重复元素或分组限制时需要另用公式。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"排列组合 | netcn 工具","description":"输入总数 n 和选取数 r，计算排列数 P(n,r)、组合数 C(n,r) 以及 n! 和 r!。适合概率、统计和抽奖问题；有重复元素或分组限制时需要另用公式。","url":"https://tools.netcn.org/study/permutation/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"学习 / 办公 / 开发","item":"https://tools.netcn.org/study/"},{"@type":"ListItem","position":3,"name":"排列组合","item":"https://tools.netcn.org/study/permutation/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什么时候用排列，什么时候用组合？","acceptedAnswer":{"@type":"Answer","text":"顺序重要用排列，只关心选了哪些用组合。"}},{"@type":"Question","name":"彩票中奖概率怎么算？","acceptedAnswer":{"@type":"Answer","text":"通常用组合数；例如 33 选 6 的组合数是 1,107,568。"}},{"@type":"Question","name":"有重复元素怎么办？","acceptedAnswer":{"@type":"Answer","text":"本工具不处理；需除以各重复元素阶乘。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/" aria-current="page">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/study/">学习 / 办公 / 开发</a><span class="sep">/</span><span>排列组合</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">计算器</p>
+  <h1>排列组合</h1>
+  <p class="lead">输入总数 n 和选取数 r，计算排列数 P(n,r)、组合数 C(n,r) 以及 n! 和 r!。适合概率、统计和抽奖问题；有重复元素或分组限制时需要另用公式。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-calc-tool="permutation">
+  <div class="card-kicker">计算器</div>
+  <h2>算排列、组合和阶乘</h2>
+  <div class="calc-form cols-2"><div class="field"><label for="permN">总数 n</label><div class="input-row"><input id="permN" type="number" inputmode="decimal" min="0" max="170" step="1" value="6"></div></div><div class="field"><label for="permR">选取 r</label><div class="input-row"><input id="permR" type="number" inputmode="decimal" min="0" max="170" step="1" value="2"></div></div></div>
+  <div class="calc-error" id="permutationError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big"><strong id="permP">—</strong><span>种</span></div>
+    <div class="calc-stats"><div><span>组合数 C(n,r)</span><strong id="permC">—</strong></div><div><span>n!</span><strong id="permFactN">—</strong></div><div><span>r!</span><strong id="permFactR">—</strong></div><div><span>公式</span><strong id="permFormula">—</strong></div></div>
+  </div>
+  
+  <script type="application/json" id="calc-config">{"tool":"permutation"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>排列考虑顺序，组合不考虑顺序；P(n,r)=n!/(n−r)!，C(n,r)=n!/(r!(n−r)!)。本工具按不重复选取计算，n 上限 170，超过后阶乘会超出双精度范围。含重复元素的排列数为 n!/(n1!n2!…)。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>combinatorics formulas for permutations and combinations</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么算</div><h2>使用提示</h2><p>排列考虑顺序，组合不考虑顺序；P(n,r)=n!/(n−r)!，C(n,r)=n!/(r!(n−r)!)。本工具按不重复选取计算，n 上限 170，超过后阶乘会超出双精度范围。含重复元素的排列数为 n!/(n1!n2!…)。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>什么时候用排列，什么时候用组合？</summary>
+  <p>顺序重要用排列，只关心选了哪些用组合。</p>
+</details><details>
+  <summary>彩票中奖概率怎么算？</summary>
+  <p>通常用组合数；例如 33 选 6 的组合数是 1,107,568。</p>
+</details><details>
+  <summary>有重复元素怎么办？</summary>
+  <p>本工具不处理；需除以各重复元素阶乘。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/study/percentage/"><span>百分比计算</span><span class="code">CALC</span></a><a class="related-link" href="/study/fraction/"><span>分数计算</span><span class="code">CALC</span></a><a class="related-link" href="/study/statistics/"><span>基本统计</span><span class="code">CALC</span></a><a class="related-link" href="/study/base/"><span>进制转换</span><span class="code">CALC</span></a><a class="related-link" href="/study/download-time/"><span>下载时间</span><span class="code">CALC</span></a><a class="related-link" href="/study/ppi/"><span>屏幕 PPI</span><span class="code">CALC</span></a><a class="related-link" href="/study/color/"><span>颜色转换</span><span class="code">CALC</span></a><a class="related-link" href="/study/final-grade/"><span>期末成绩</span><span class="code">CALC</span></a><a class="related-link" href="/study/aspect-ratio/"><span>宽高比</span><span class="code">CALC</span></a><a class="related-link" href="/study/gpa/"><span>GPA 绩点</span><span class="code">CALC</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/calc-core.js?v=20261218a2"></script>
+<script src="/assets/calc-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

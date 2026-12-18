@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en" data-alt-href="/search/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','en');document.cookie='ncn_lang=en;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search all netcn tools by name or alias, or browse every tool by hub.">
+  <meta name="robots" content="noindex, follow">
+  <title>Search tools</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn Tools">
+  <link rel="canonical" href="https://tools.netcn.org/en/search/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/search/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/search/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/search/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn Tools">
+  <meta property="og:title" content="Search tools">
+  <meta property="og:description" content="Search all netcn tools by name or alias, or browse every tool by hub.">
+  <meta property="og:url" content="https://tools.netcn.org/en/search/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Search tools">
+  <meta name="twitter:description" content="Search all netcn tools by name or alias, or browse every tool by hub.">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn Tools","url":"https://tools.netcn.org/","inLanguage":"en"}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn site navigation">
+  <a class="nc-brand" href="/en/" aria-label="Back to home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Tools</span></a>
+  <nav class="nc-sw" aria-label="netcn sites"><a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a></nav>
+  <form class="nc-search has-icon" action="/en/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="Search tools..." aria-label="Search">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/en/about/">About</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to Chinese">ZH</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="Tool categories"><div class="nc-subnav-inner">
+<a href="/en/money/">Money</a><a href="/en/time/">Time</a><a href="/en/body/">Body</a><a href="/en/units/">Measure</a><a href="/en/sizes/">Sizes</a><a href="/en/text/">Text</a><a href="/en/files/">Files</a><a href="/en/life/">Life</a><a href="/en/study/">Study</a><a href="/en/fun/">Fun</a><a href="/en/detect/">Diagnostics</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="/en/">Home</a><span class="sep">/</span><span>Search</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">SEARCH</p>
+  <h1>Search tools</h1>
+  <p class="lead">Search by tool name, alias or common question, or browse all tools by hub below.</p>
+  
+</header>
+<form class="search-box" action="/en/search/" method="get"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="searchInput" type="search" name="q" placeholder="Search tools..." aria-label="Search"><button class="search-go" type="submit">Search</button></form>
+<p class="search-hint" id="searchStatus">Browse all tools below, or type a keyword to search.</p>
+<div class="tool-grid" id="searchResults" aria-live="polite"></div>
+<div class="empty-state" id="searchEmpty"><strong>No matching tools</strong><span>Try a shorter keyword or clear the search to browse by hub.</span></div>
+<div class="search-browse" id="searchBrowse">
+<section class="search-browse-group" id="searchPopular">
+  <div class="section-head"><div><p class="kicker">POPULAR</p><h2>Popular tools</h2></div><p>Start with the tools people reach for most often.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/units/length/">
+  <h3>Length Converter</h3><p>Convert inches, centimeters, meters, feet and regional chi units.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/weight/">
+  <h3>Weight Converter</h3><p>Convert kilograms, jin, pounds, ounces, stones, tons and carats.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/temperature/">
+  <h3>Temperature Converter</h3><p>Convert Celsius, Fahrenheit and Kelvin with exact formulas.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/shoes-men/">
+  <h3>Men's Shoe Sizes</h3><p>Men's shoe size chart for EU, US, UK, JP and CN.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/currency/">
+  <h3>Currency Converter</h3><p>Convert 10 common currencies with live reference rates; failures are shown, never faked.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/loan/">
+  <h3>Loan Calculator</h3><p>Monthly payment, total interest and amortization for two loan types.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/compound/">
+  <h3>Compound Interest</h3><p>Future value and interest for a deposit with monthly contributions.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/bmi/">
+  <h3>BMI Calculator</h3><p>BMI from height and weight with Chinese adult reference ranges.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/date-diff/">
+  <h3>Date Difference</h3><p>Days, weeks, months and workdays between two dates.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/age/">
+  <h3>Age Calculator</h3><p>Age in years, months and days, plus total days and next birthday.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/word-count/">
+  <h3>Word &amp; Character Count</h3><p>Count characters, words, lines and reading time.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/json/">
+  <h3>JSON Formatter</h3><p>Format, minify and validate JSON locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/base64/">
+  <h3>Base64 Encode / Decode</h3><p>Convert UTF-8 text to and from Base64 locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section>
+<section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/money/">Money</a></h2></div><p>Exchange rates, rate tables, travel budgets, loans, compound interest, discounts, unit prices, inflation, ROI, APR, down payments and debt payoff.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/currency/">
+  <h3>Currency Converter</h3><p>Convert 10 common currencies with live reference rates; failures are shown, never faked.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/currency/rates/">
+  <h3>Exchange Rate Table</h3><p>See reference rates for 10 common currencies against any base currency.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/currency/travel-budget/">
+  <h3>Travel Budget</h3><p>Convert a daily budget, days and fixed costs into your home currency.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/loan/">
+  <h3>Loan Calculator</h3><p>Monthly payment, total interest and amortization for two loan types.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/compound/">
+  <h3>Compound Interest</h3><p>Future value and interest for a deposit with monthly contributions.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/discount/">
+  <h3>Discount &amp; Split Bill</h3><p>Final price after discount and coupon, savings and per-person split.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/unit-price/">
+  <h3>Unit Price Compare</h3><p>Compare the unit price of two products and find the cheaper one.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/tip/">
+  <h3>Tip Calculator</h3><p>Calculate tip and per-person totals from a bill and party size.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/tax/">
+  <h3>Tax Calculator</h3><p>Convert between tax-inclusive and tax-exclusive prices.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/savings-goal/">
+  <h3>Savings Goal</h3><p>Estimate how long it takes to reach a savings target.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/installment/">
+  <h3>Installment Calculator</h3><p>Estimate monthly payment and total fees for an installment plan.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/cagr/">
+  <h3>CAGR Calculator</h3><p>Calculate compound annual growth rate from start, end and years.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/inflation/">
+  <h3>Inflation Calculator</h3><p>Project future prices or today's purchasing power using an average inflation rate.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/roi/">
+  <h3>ROI Calculator</h3><p>Calculate profit, total ROI and annualized return.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/apr/">
+  <h3>APR &amp; APY</h3><p>Convert a nominal APR into the effective annual rate APY and periodic rates.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/down-payment/">
+  <h3>Down Payment</h3><p>Calculate the down payment, loan amount and monthly payment from price, rate and term.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/debt-payoff/">
+  <h3>Debt Payoff</h3><p>Estimate months to clear a balance and the total interest at a fixed monthly payment.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/time/">Time</a></h2></div><p>Date differences, age, countdowns, time zones, meetings, timestamps and workdays.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/time/date-diff/">
+  <h3>Date Difference</h3><p>Days, weeks, months and workdays between two dates.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/age/">
+  <h3>Age Calculator</h3><p>Age in years, months and days, plus total days and next birthday.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/timezone/">
+  <h3>Time Zone Converter</h3><p>Convert date and time between zones with automatic daylight saving.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/meeting/">
+  <h3>Meeting Planner</h3><p>See local times in 10 cities at once and find workable meeting hours.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/countdown/">
+  <h3>Countdown</h3><p>Live countdown to a chosen date and time, or elapsed time after it.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/timestamp/">
+  <h3>Unix Timestamp</h3><p>Convert Unix seconds or milliseconds to local and UTC date-time, and back.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/week/">
+  <h3>Week Number</h3><p>Find the ISO 8601 week number and the week's start and end dates.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/day-of-year/">
+  <h3>Day of Year</h3><p>See the day number, days remaining and year progress.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/date-add/">
+  <h3>Date Add / Subtract</h3><p>Add or subtract years, months, weeks and days from a date.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/duration/">
+  <h3>Time Duration</h3><p>Calculate days, hours and minutes between two date-times.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/lunar-calendar/">
+  <h3>Lunar Calendar</h3><p>Lunar date, solar terms, zodiac/sexagenary cycle lookup; no public holidays.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/body/">Body</a></h2></div><p>BMI, metabolism, body fat, pregnancy, pace, water, sleep, macros, 1RM, ideal weight and waist-to-hip ratio.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/body/bmi/">
+  <h3>BMI Calculator</h3><p>BMI from height and weight with Chinese adult reference ranges.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/bmr/">
+  <h3>BMR &amp; TDEE</h3><p>Estimate basal metabolic rate and daily energy expenditure.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/body-fat/">
+  <h3>Body Fat Estimate</h3><p>Estimate body fat, fat mass and lean mass with the US Navy formula.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/pregnancy/">
+  <h3>Due Date Calculator</h3><p>Estimate due date, gestational age and days remaining.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/pace/">
+  <h3>Pace Calculator</h3><p>Calculate pace, speed and per-kilometer splits.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/water/">
+  <h3>Daily Water Intake</h3><p>Estimate a daily water range from weight, exercise and climate.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/heart-rate/">
+  <h3>Heart Rate Zones</h3><p>Estimate max heart rate and five training zones from age and resting HR.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/steps/">
+  <h3>Steps Calculator</h3><p>Convert steps to distance, time and estimated calories.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/macro/">
+  <h3>Macro Split</h3><p>Turn daily calories and macro percentages into grams of protein, carbs and fat.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/one-rep-max/">
+  <h3>One-Rep Max</h3><p>Estimate your one-rep max from weight and reps, with a training percentage table.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/ideal-weight/">
+  <h3>Ideal Weight</h3><p>Estimate ideal weight with four formulas and compare it with a healthy BMI range.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/waist-hip/">
+  <h3>Waist-to-Hip Ratio</h3><p>Calculate waist-to-hip ratio and flag risk using WHO thresholds.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/sleep/">
+  <h3>Sleep Cycle</h3><p>Work backward from a wake time, or forward from bedtime, in 90-minute sleep cycles.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/units/">Measure</a></h2></div><p>Length, area, volume, weight, temperature, speed, pressure, energy, power, fuel economy, time and data storage, plus shoes, clothing, paper, TV, ring, mattress, photo and luggage sizes.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/units/length/">
+  <h3>Length Converter</h3><p>Convert inches, centimeters, meters, feet and regional chi units.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/area/">
+  <h3>Area Converter</h3><p>Convert square meters, mu, ping, acres, hectares and square feet.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/volume/">
+  <h3>Volume Converter</h3><p>Convert liters, milliliters, US/UK gallons, pints, cups and fluid ounces.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/weight/">
+  <h3>Weight Converter</h3><p>Convert kilograms, jin, pounds, ounces, stones, tons and carats.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/temperature/">
+  <h3>Temperature Converter</h3><p>Convert Celsius, Fahrenheit and Kelvin with exact formulas.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/speed/">
+  <h3>Speed Converter</h3><p>Convert km/h, mph, m/s, knots and ft/s.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/pressure/">
+  <h3>Pressure Converter</h3><p>Convert pascals, bar, psi, atmospheres, mmHg and inHg.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/energy/">
+  <h3>Energy Converter</h3><p>Convert joules, calories, kWh, BTU and electronvolts.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/power/">
+  <h3>Power Converter</h3><p>Convert watts, kilowatts, PS, hp and BTU/h.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/fuel/">
+  <h3>Fuel Economy Converter</h3><p>Convert L/100km, km/L, US MPG and UK MPG (reciprocal).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/time/">
+  <h3>Time Unit Converter</h3><p>Convert seconds, minutes, hours, days, weeks and average months/years.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/data/">
+  <h3>Data Storage Converter</h3><p>Convert bits, bytes, KB/KiB, MB/MiB, GB/GiB and TB/TiB.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/angle/">
+  <h3>Angle Converter</h3><p>Convert degrees, radians, gradians, arcminutes, arcseconds and turns.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/density/">
+  <h3>Density Converter</h3><p>Convert kg/m³, g/cm³, g/L, kg/L, lb/ft³ and lb/in³.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/force/">
+  <h3>Force Converter</h3><p>Convert newtons, kilonewtons, kgf, lbf, dynes and tonne-force.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/torque/">
+  <h3>Torque Converter</h3><p>Convert N·m, kgf·m, lbf·ft and lbf·in.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/shoes-men/">
+  <h3>Men's Shoe Sizes</h3><p>Men's shoe size chart for EU, US, UK, JP and CN.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/shoes-women/">
+  <h3>Women's Shoe Sizes</h3><p>Women's shoe size chart for EU, US, UK, JP and CN.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/shoes-kids/">
+  <h3>Kids' Shoe Sizes</h3><p>Kids' shoe size chart for EU, US, UK, JP and CN.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/clothing-men/">
+  <h3>Men's Clothing Sizes</h3><p>Men's clothing size chart for CN, EU, US and UK.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/clothing-women/">
+  <h3>Women's Clothing Sizes</h3><p>Women's clothing size chart for CN, EU, US and UK.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/clothing-kids/">
+  <h3>Kids' Clothing Sizes</h3><p>Kids' clothing sizes by height, chest and waist.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/paper/">
+  <h3>Paper Sizes</h3><p>A/B/C series, Letter, Legal and photo print sizes.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/tv/">
+  <h3>TV Sizes</h3><p>TV/monitor diagonal, width, height and viewing distance.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/ring/">
+  <h3>Ring Sizes</h3><p>Ring size chart for US, UK, EU/ISO, HK and JP.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/mattress/">
+  <h3>Mattress Sizes</h3><p>Mattress sizes for China, the US, the UK and Europe.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/photo/">
+  <h3>Photo Sizes</h3><p>ID photo, 1-inch/2-inch and 3R–8R sizes with 300 dpi pixel references.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/luggage/">
+  <h3>Luggage Sizes</h3><p>16–32 inch luggage dimensions, volume and carry-on guidance.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/text/">Text</a></h2></div><p>Word counts, case, JSON/CSV, Base64, URLs, hashes, UUIDs, regex and text diff.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/text/word-count/">
+  <h3>Word &amp; Character Count</h3><p>Count characters, words, lines and reading time.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/case/">
+  <h3>Case Converter</h3><p>Upper case, lower case, title case and sentence case.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/json/">
+  <h3>JSON Formatter</h3><p>Format, minify and validate JSON locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/json-csv/">
+  <h3>JSON ↔ CSV</h3><p>Convert between a JSON array of objects and CSV tables.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/base64/">
+  <h3>Base64 Encode / Decode</h3><p>Convert UTF-8 text to and from Base64 locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/url/">
+  <h3>URL Encode / Decode</h3><p>Percent-encode or decode URL components and text.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/hash/">
+  <h3>Hash Generator</h3><p>Compute SHA-1, SHA-256, SHA-384 or SHA-512 digests.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/uuid/">
+  <h3>UUID Generator</h3><p>Generate random UUID v4 values in bulk and copy them.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/regex/">
+  <h3>Regex Tester</h3><p>Test JavaScript regular expressions and highlight matches.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/diff/">
+  <h3>Text Diff</h3><p>Compare two texts line by line and mark additions and deletions.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/dedupe/">
+  <h3>Remove Duplicate Lines</h3><p>Remove duplicate lines and keep the first occurrence.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/sort/">
+  <h3>Sort Lines</h3><p>Sort lines alphabetically, numerically, by length or reverse.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/trim/">
+  <h3>Trim Whitespace</h3><p>Remove leading/trailing spaces, blank lines and extra spaces.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/reverse/">
+  <h3>Reverse Text</h3><p>Reverse characters, words or line order.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/slug/">
+  <h3>Slug Generator</h3><p>Turn a title into a lowercase, hyphen-separated URL slug.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/lorem/">
+  <h3>Lorem Ipsum</h3><p>Generate Lorem Ipsum placeholder text for layout testing.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/password/">
+  <h3>Password Generator</h3><p>Generate random passwords with a chosen length and character set.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/password-strength/">
+  <h3>Password Strength</h3><p>Estimate password entropy and brute-force time.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/roman/">
+  <h3>Roman Numerals</h3><p>Convert between Arabic numbers and Roman numerals.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/morse/">
+  <h3>Morse Code</h3><p>Convert English letters and digits to and from Morse code.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/qr-code/">
+  <h3>QR Code Generator</h3><p>Locally generated QR code, PNG/SVG download; jsQR self-decode verification.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/files/">Files</a></h2></div><p>Image compression, conversion, resize, rotate and filters, plus PDF merge, split, rotate, page removal and images to PDF.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/files/image-compress/">
+  <h3>Image Compressor</h3><p>Compress JPG, PNG and WebP locally with quality and max width controls.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-convert/">
+  <h3>Image Converter</h3><p>Convert between JPG, PNG and WebP locally with quality control.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-resize/">
+  <h3>Image Resizer</h3><p>Resize an image by pixel width and height with optional aspect lock.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-rotate/">
+  <h3>Rotate &amp; Flip Image</h3><p>Rotate by 90°, 180° or 270°, or flip horizontally and vertically.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-filter/">
+  <h3>Image Filters</h3><p>Apply grayscale, sepia, invert, brightness and contrast filters locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-crop/">
+  <h3>Image Cropper</h3><p>Center-crop images to 1:1, 4:3, 16:9 and other ratios.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-watermark/">
+  <h3>Image Watermark</h3><p>Add a text watermark with adjustable position, opacity and size.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-merge/">
+  <h3>PDF Merge</h3><p>Merge multiple PDFs in order locally; files are never uploaded.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-split/">
+  <h3>PDF Split / Extract</h3><p>Extract a page range from a PDF into a new file.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-rotate/">
+  <h3>PDF Rotate</h3><p>Rotate every page of a PDF by 90°, 180° or 270°.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-remove-pages/">
+  <h3>Remove PDF Pages</h3><p>Delete selected pages from a PDF and create a new file.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-to-pdf/">
+  <h3>Images to PDF</h3><p>Combine multiple JPG, PNG and WebP images into one PDF in order.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-page-numbers/">
+  <h3>PDF Page Numbers</h3><p>Add page numbers to a PDF with a start number and position.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-watermark/">
+  <h3>PDF Watermark</h3><p>Add a diagonal text watermark to every page of a PDF.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/life/">Life</a></h2></div><p>Paint, tiles, wallpaper, flooring, electricity, fuel, recipe scaling, oven temperatures, coffee ratios, AC sizing, curtains, rugs, pools and concrete.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/life/paint/">
+  <h3>Paint Calculator</h3><p>Estimate wall paint from room dimensions, coats and coverage.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/electricity/">
+  <h3>Electricity Cost</h3><p>Estimate energy use and cost from power, hours and price.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/fuel-cost/">
+  <h3>Fuel Cost Calculator</h3><p>Estimate fuel cost and cost per kilometer from distance and consumption.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/tile/">
+  <h3>Tile Calculator</h3><p>Estimate tile count and boxes from area, tile size and waste.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/wallpaper/">
+  <h3>Wallpaper Calculator</h3><p>Estimate wallpaper rolls from wall area, roll size and waste.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/floor/">
+  <h3>Flooring Calculator</h3><p>Estimate planks and boxes from area, plank size and waste.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/coffee/">
+  <h3>Coffee Ratio</h3><p>Calculate water and cups from coffee dose and brew ratio.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/recipe/">
+  <h3>Recipe Scaler</h3><p>Scale ingredient quantities by serving ratio while keeping units.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/oven/">
+  <h3>Oven Temperature</h3><p>Convert oven temperatures between Celsius, Fahrenheit, gas mark and fan.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/ac-btu/">
+  <h3>AC Size (BTU)</h3><p>Estimate air-conditioner capacity from room area, height, floor, sun exposure and occupants.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/curtain/">
+  <h3>Curtain Fabric</h3><p>Calculate curtain panels and fabric from window width, fullness and fabric width.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/rug/">
+  <h3>Rug Size</h3><p>Recommend a rug size and nearest standard size from room dimensions and coverage.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/pool/">
+  <h3>Pool Volume</h3><p>Calculate water volume, tonnage and salt for rectangular or round pools.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/concrete/">
+  <h3>Concrete Volume</h3><p>Estimate concrete volume, cement bags, sand and gravel from dimensions and waste.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/white-noise/">
+  <h3>White Noise</h3><p>Locally generated white/pink/brown noise for sleep and focus; no audio files, no upload.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/pomodoro/">
+  <h3>Pomodoro Timer</h3><p>Pomodoro timer: 25/5, 50/10, custom; end chime generated locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/study/">Study</a></h2></div><p>Percentages, fractions, statistics, GPA, number bases, scientific notation, quadratics, GCD/LCM, combinatorics, screen/PPI, download time, colors and developer tools.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/study/percentage/">
+  <h3>Percentage Calculator</h3><p>Calculate a percentage of a number, a proportion and percent change.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/fraction/">
+  <h3>Fraction Calculator</h3><p>Simplify fractions and convert to decimals and percentages.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/statistics/">
+  <h3>Basic Statistics</h3><p>Count, sum, mean, median, min, max and sample standard deviation.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/base/">
+  <h3>Number Base Converter</h3><p>Convert between binary, octal, decimal and hexadecimal.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/download-time/">
+  <h3>Download Time</h3><p>Estimate download time from file size and network speed.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/ppi/">
+  <h3>Screen PPI</h3><p>Calculate pixel density from resolution and diagonal size.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/color/">
+  <h3>Color Converter</h3><p>Convert HEX, RGB and HSL color values with a preview swatch.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/final-grade/">
+  <h3>Final Grade Needed</h3><p>Calculate the final exam score needed to reach a target grade.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/aspect-ratio/">
+  <h3>Aspect Ratio</h3><p>Calculate an aspect ratio and scale to a target dimension.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/gpa/">
+  <h3>GPA Calculator</h3><p>Calculate a 4.0-scale GPA from course credits and letter grades.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/scientific/">
+  <h3>Scientific Notation</h3><p>Convert a number into scientific notation, E notation and engineering notation.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/quadratic/">
+  <h3>Quadratic Solver</h3><p>Solve ax²+bx+c=0 with discriminant, roots and vertex.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/gcd-lcm/">
+  <h3>GCD &amp; LCM</h3><p>Find the GCD, LCM and prime factorisation of two integers.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/rounding/">
+  <h3>Rounding</h3><p>Round a number to a chosen number of decimals with several rounding rules.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/permutation/">
+  <h3>Permutations &amp; Combinations</h3><p>Calculate permutations, combinations and factorials.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/color-contrast/">
+  <h3>Color Contrast Checker</h3><p>Check foreground vs background color contrast against WCAG AA/AAA.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/color-palette/">
+  <h3>Color Palette</h3><p>Color Palette</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/css-gradient/">
+  <h3>CSS Gradient</h3><p>CSS Gradient</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/css-shadow/">
+  <h3>CSS Shadow</h3><p>CSS Shadow</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/css-radius/">
+  <h3>CSS Radius</h3><p>CSS Radius</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/fun/">Fun</a></h2></div><p>Dice, coins, random numbers, pickers, wheels, zodiac, Chinese zodiac, rock-paper-scissors, Magic 8 Ball, lottery odds and birthday countdowns.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/fun/dice/">
+  <h3>Dice Roller</h3><p>Roll 1–10 dice with multiple sides and see results and total.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/coin/">
+  <h3>Coin Flip</h3><p>Flip 1–100 coins and count heads and tails.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/random-number/">
+  <h3>Random Number</h3><p>Generate random integers in a range, with optional uniqueness.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/picker/">
+  <h3>Random Picker</h3><p>Pick one or more random items from a pasted list.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/zodiac/">
+  <h3>Zodiac Signs</h3><p>Find your Western zodiac sign and Chinese zodiac animal by birth date.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/rps/">
+  <h3>Rock Paper Scissors</h3><p>Play rock-paper-scissors against the computer and track the score.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/magic-8/">
+  <h3>Magic 8 Ball</h3><p>Ask a question and shake for a random answer.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/lottery/">
+  <h3>Lottery Odds</h3><p>Calculate the chance of matching m numbers when k are drawn from n.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/fun/birthday/">
+  <h3>Birthday Countdown</h3><p>Count the days to your next birthday, with weekday and turning age.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">HUB</p><h2><a href="/en/detect/">Diagnostics</a></h2></div><p>Screen, browser, sensor and network checks: refresh rate, dead pixels, feature support and benchmarks, all local.</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/en/detect/screen-refresh/">
+  <h3>Screen Refresh Rate</h3><p>Measure the screen refresh rate (Hz) with requestAnimationFrame.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/screen-dead-pixel/">
+  <h3>Dead Pixel Test</h3><p>Full-screen solid colors to spot dead, stuck and dark pixels.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/screen-response/">
+  <h3>Response Time Test</h3><p>Scrolling stripes to estimate screen response time and motion blur.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-info/">
+  <h3>Browser Info</h3><p>Show browser, engine, OS, language, screen and hardware concurrency.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-features/">
+  <h3>Feature Support</h3><p>Check support for WebGL, WebGPU, WebRTC, Service Workers and more.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-perf/">
+  <h3>Performance Benchmark</h3><p>Lightweight JS benchmark: integer/float math, strings and array ops timing.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-light/">
+  <h3>Ambient Light Sensor</h3><p>Read ambient light sensor illuminance (lux) in real time on supported devices.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-device-motion/">
+  <h3>Device Motion</h3><p>Read gyroscope and accelerometer data: tilt, rotation, acceleration.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-battery/">
+  <h3>Battery Status</h3><p>Read battery level, charging state and estimated time (Battery Status API).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-network/">
+  <h3>Network Status</h3><p>Show online state, connection type and downlink estimate (Network Information API).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/screen-dpi/">
+  <h3>Screen DPI</h3><p>Compute physical screen DPI/PPI (requires the physical size).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-storage/">
+  <h3>Storage Estimate</h3><p>Show storage quota and usage (StorageManager.estimate).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-ping/">
+  <h3>Network Latency</h3><p>Ping public endpoints to measure latency (degrades visibly on failure).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-dns/">
+  <h3>DNS Resolution</h3><p>Test domain resolution via public DNS-over-HTTPS.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-ipv/">
+  <h3>IP &amp; Connection</h3><p>Look up public IP, connection type and ISP via public API.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-https/">
+  <h3>HTTPS &amp; Certificate</h3><p>Show the page's HTTPS status and certificate info.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-speed/">
+  <h3>Download Speed</h3><p>Download a public test file to measure speed (degrades visibly on failure).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-webrtc/">
+  <h3>WebRTC Leak</h3><p>Check whether WebRTC exposes local/private IPs.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-connectivity/">
+  <h3>Connectivity</h3><p>Probe multiple public endpoints and summarize reachability.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-frame-rate/">
+  <h3>Frame Rate Monitor</h3><p>Monitor the page's rendering frame rate (FPS) in real time.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-memory/">
+  <h3>Memory Usage</h3><p>Monitor JS heap memory (when Chrome/Edge support it).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-long-task/">
+  <h3>Long Task Monitor</h3><p>Monitor tasks over 50ms (PerformanceObserver).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-nav-timing/">
+  <h3>Page Load Timing</h3><p>Show navigation timing (DNS/TCP/TTFB/render complete).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section>
+</div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn sites">
+<a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a>
+  </nav>
+  <span class="nc-foot-note">Content CC BY 4.0 · Code MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">Disclaimer</a>
+  <span class="nc-foot-site">Tools · local processing</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/search.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

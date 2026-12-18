@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-alt-href="/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','en');document.cookie='ncn_lang=en;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Units, sizes, exchange rates and everyday tools. Calculations run in your browser; files are never uploaded.">
+  
+  <title>netcn Tools · Units, Sizes &amp; Everyday Calculators</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn Tools">
+  <link rel="canonical" href="https://tools.netcn.org/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn Tools">
+  <meta property="og:title" content="netcn Tools · Units, Sizes &amp; Everyday Calculators">
+  <meta property="og:description" content="Units, sizes, exchange rates and everyday tools. Calculations run in your browser; files are never uploaded.">
+  <meta property="og:url" content="https://tools.netcn.org/en/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="netcn Tools · Units, Sizes &amp; Everyday Calculators">
+  <meta name="twitter:description" content="Units, sizes, exchange rates and everyday tools. Calculations run in your browser; files are never uploaded.">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn Tools","url":"https://tools.netcn.org/","inLanguage":"en"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Money","url":"https://tools.netcn.org/en/money/"},{"@type":"ListItem","position":2,"name":"Time","url":"https://tools.netcn.org/en/time/"},{"@type":"ListItem","position":3,"name":"Body","url":"https://tools.netcn.org/en/body/"},{"@type":"ListItem","position":4,"name":"Measure","url":"https://tools.netcn.org/en/units/"},{"@type":"ListItem","position":5,"name":"Text","url":"https://tools.netcn.org/en/text/"},{"@type":"ListItem","position":6,"name":"Files","url":"https://tools.netcn.org/en/files/"},{"@type":"ListItem","position":7,"name":"Life","url":"https://tools.netcn.org/en/life/"},{"@type":"ListItem","position":8,"name":"Study","url":"https://tools.netcn.org/en/study/"},{"@type":"ListItem","position":9,"name":"Fun","url":"https://tools.netcn.org/en/fun/"},{"@type":"ListItem","position":10,"name":"Diagnostics","url":"https://tools.netcn.org/en/detect/"}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn site navigation">
+  <a class="nc-brand" href="/en/" aria-label="Back to home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Tools</span></a>
+  <nav class="nc-sw" aria-label="netcn sites"><a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a></nav>
+  <form class="nc-search has-icon" action="/en/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="Search tools..." aria-label="Search">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/en/about/">About</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to Chinese">ZH</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="Tool categories"><div class="nc-subnav-inner">
+<a href="/en/money/">Money</a><a href="/en/time/">Time</a><a href="/en/body/">Body</a><a href="/en/units/">Measure</a><a href="/en/sizes/">Sizes</a><a href="/en/text/">Text</a><a href="/en/files/">Files</a><a href="/en/life/">Life</a><a href="/en/study/">Study</a><a href="/en/fun/">Fun</a><a href="/en/detect/">Diagnostics</a>
+</div></nav>
+<main id="main">
+<section class="hero">
+  <div class="hero-copy reveal">
+    <p class="kicker">NETCN TOOLS · EVERYDAY UTILITIES</p>
+    <h1>Measure.<br><span class="accent">Compare.</span></h1>
+    <p class="lead">Units, sizes, exchange rates and everyday calculators. All calculations run in your browser; files are never uploaded. Important network data fails visibly—no fake snapshots.</p>
+    <form class="search-box" action="/en/search/" method="get" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input type="search" name="q" autocomplete="off" placeholder="Search tools, e.g. inches, shoe size, USD…" aria-label="Search tools">
+      <button class="search-go" type="submit">Search</button>
+    </form>
+    <p class="search-hint">Try: inches, shoe size, USD, BMI, PDF, percentile.</p>
+  </div>
+  <div class="hero-visual reveal d1" aria-hidden="true"><div class="sample-card"><div class="sample-top"><span>LENGTH · EXAMPLE</span><span class="dot"></span></div><div class="sample-conversion"><span class="sample-value">12</span><span class="sample-unit">in</span><span class="sample-arrow">→</span><span class="sample-value">30.48</span><span class="sample-unit">cm</span></div><p class="sample-note">1 inch = 2.54 cm · exact conversion</p><div class="ruler"></div></div></div>
+</section>
+<div class="stats-strip reveal d2"><div class="stat"><strong>172</strong><span>live tools</span></div><div class="stat"><strong>10</strong><span>scenario hubs</span></div><div class="stat"><strong>0</strong><span>file uploads</span></div><div class="stat"><strong>100%</strong><span>local calculation</span></div></div>
+<section class="section"><div class="section-head"><div><p class="kicker">START HERE</p><h2>What do you need?</h2></div><p>Pick a scenario. Each hub groups the most common tools for that situation.</p></div><div class="cat-grid"><a class="cat-card" href="/en/money/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 9.5h6M9 12h6M12 8v8"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Money</h3><p>Exchange rates, rate tables, travel budgets, loans, compound interest, discounts, unit prices, inflation, ROI, APR, down payments and debt payoff.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/time/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Time</h3><p>Date differences, age, countdowns, time zones, meetings, timestamps and workdays.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/body/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.2-7-9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7 3.8c0 5-7 9.2-7 9.2Z"/><path d="M8 12h2l1-2 1.5 4L14 12h2"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Body</h3><p>BMI, metabolism, body fat, pregnancy, pace, water, sleep, macros, 1RM, ideal weight and waist-to-hip ratio.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/units/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 7v3M11 7v5M15 7v3M19 7v5"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Measure</h3><p>Length, area, volume, weight, temperature, speed, pressure, energy, power, fuel economy, time and data storage, plus shoes, clothing, paper, TV, ring, mattress, photo and luggage sizes.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/text/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h12M4 14h16M4 18h9"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Text</h3><p>Word counts, case, JSON/CSV, Base64, URLs, hashes, UUIDs, regex and text diff.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/files/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 15 3-3 2 2 3-4 2 5"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Files</h3><p>Image compression, conversion, resize, rotate and filters, plus PDF merge, split, rotate, page removal and images to PDF.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/life/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-7 9 7"/><path d="M5 10v9h14v-9"/><path d="M9 19v-5h6v5"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Life</h3><p>Paint, tiles, wallpaper, flooring, electricity, fuel, recipe scaling, oven temperatures, coffee ratios, AC sizing, curtains, rugs, pools and concrete.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/study/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c2 1 3 2 5 2s3-1 5-2v-5"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Study</h3><p>Percentages, fractions, statistics, GPA, number bases, scientific notation, quadratics, GCD/LCM, combinatorics, screen/PPI, download time, colors and developer tools.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/fun/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r=".8"/><circle cx="15" cy="9" r=".8"/><circle cx="9" cy="15" r=".8"/><circle cx="15" cy="15" r=".8"/><circle cx="12" cy="12" r=".8"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Fun</h3><p>Dice, coins, random numbers, pickers, wheels, zodiac, Chinese zodiac, rock-paper-scissors, Magic 8 Ball, lottery odds and birthday countdowns.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a><a class="cat-card" href="/en/detect/">
+  <div class="cat-top"><span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/><path d="M8 11h6M11 8v6"/></svg></span><span class="badge live">Live</span></div>
+  <h3>Diagnostics</h3><p>Screen, browser, sensor and network checks: refresh rate, dead pixels, feature support and benchmarks, all local.</p>
+  <div class="cat-meta"><span class="badge">Tools ready</span></div>
+  <span class="cat-link">Open hub</span>
+</a></div></section>
+<section class="section"><div class="section-head"><div><p class="kicker">POPULAR TOOLS</p><h2>Live now</h2></div><p>A curated 30; browse every tool by hub above or use search.</p></div><div class="tool-grid"><a class="tool-card" href="/en/currency/">
+  <h3>Currency Converter</h3><p>Convert 10 common currencies with live reference rates; failures are shown, never faked.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/length/">
+  <h3>Length Converter</h3><p>Convert inches, centimeters, meters, feet and regional chi units.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/weight/">
+  <h3>Weight Converter</h3><p>Convert kilograms, jin, pounds, ounces, stones, tons and carats.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/units/temperature/">
+  <h3>Temperature Converter</h3><p>Convert Celsius, Fahrenheit and Kelvin with exact formulas.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/sizes/shoes-men/">
+  <h3>Men's Shoe Sizes</h3><p>Men's shoe size chart for EU, US, UK, JP and CN.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/date-diff/">
+  <h3>Date Difference</h3><p>Days, weeks, months and workdays between two dates.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/timezone/">
+  <h3>Time Zone Converter</h3><p>Convert date and time between zones with automatic daylight saving.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/time/countdown/">
+  <h3>Countdown</h3><p>Live countdown to a chosen date and time, or elapsed time after it.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/loan/">
+  <h3>Loan Calculator</h3><p>Monthly payment, total interest and amortization for two loan types.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/compound/">
+  <h3>Compound Interest</h3><p>Future value and interest for a deposit with monthly contributions.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/discount/">
+  <h3>Discount &amp; Split Bill</h3><p>Final price after discount and coupon, savings and per-person split.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/tip/">
+  <h3>Tip Calculator</h3><p>Calculate tip and per-person totals from a bill and party size.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/down-payment/">
+  <h3>Down Payment</h3><p>Calculate the down payment, loan amount and monthly payment from price, rate and term.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/money/inflation/">
+  <h3>Inflation Calculator</h3><p>Project future prices or today's purchasing power using an average inflation rate.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/bmi/">
+  <h3>BMI Calculator</h3><p>BMI from height and weight with Chinese adult reference ranges.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/bmr/">
+  <h3>BMR &amp; TDEE</h3><p>Estimate basal metabolic rate and daily energy expenditure.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/body-fat/">
+  <h3>Body Fat Estimate</h3><p>Estimate body fat, fat mass and lean mass with the US Navy formula.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/pregnancy/">
+  <h3>Due Date Calculator</h3><p>Estimate due date, gestational age and days remaining.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/pace/">
+  <h3>Pace Calculator</h3><p>Calculate pace, speed and per-kilometer splits.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/body/sleep/">
+  <h3>Sleep Cycle</h3><p>Work backward from a wake time, or forward from bedtime, in 90-minute sleep cycles.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/recipe/">
+  <h3>Recipe Scaler</h3><p>Scale ingredient quantities by serving ratio while keeping units.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/oven/">
+  <h3>Oven Temperature</h3><p>Convert oven temperatures between Celsius, Fahrenheit, gas mark and fan.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/paint/">
+  <h3>Paint Calculator</h3><p>Estimate wall paint from room dimensions, coats and coverage.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/life/electricity/">
+  <h3>Electricity Cost</h3><p>Estimate energy use and cost from power, hours and price.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-compress/">
+  <h3>Image Compressor</h3><p>Compress JPG, PNG and WebP locally with quality and max width controls.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/pdf-merge/">
+  <h3>PDF Merge</h3><p>Merge multiple PDFs in order locally; files are never uploaded.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/files/image-to-pdf/">
+  <h3>Images to PDF</h3><p>Combine multiple JPG, PNG and WebP images into one PDF in order.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/word-count/">
+  <h3>Word &amp; Character Count</h3><p>Count characters, words, lines and reading time.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/text/json/">
+  <h3>JSON Formatter</h3><p>Format, minify and validate JSON locally.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/study/percentage/">
+  <h3>Percentage Calculator</h3><p>Calculate a percentage of a number, a proportion and percent change.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div></section>
+<section class="section"><div class="section-head"><div><p class="kicker">LOCAL FIRST</p><h2>The math stays on your device</h2></div><p>No server processing, no file uploads, no accounts.</p></div><div class="local-grid"><div class="local-item"><span class="local-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 15 3-3 2 2 3-4 2 5"/></svg></span><div><h3>Browser processing</h3><p>Converters, text and file tools run locally.</p></div></div><div class="local-item"><span class="local-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 7v3M11 7v5M15 7v3M19 7v5"/></svg></span><div><h3>No uploads</h3><p>Files stay in your browser.</p></div></div><div class="local-item"><span class="local-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 9.5h6M9 12h6M12 8v8"/></svg></span><div><h3>Failures are visible</h3><p>Network data fails with a clear message, not a fake rate.</p></div></div></div></section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn sites">
+<a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a>
+  </nav>
+  <span class="nc-foot-note">Content CC BY 4.0 · Code MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">Disclaimer</a>
+  <span class="nc-foot-site">Tools · local processing</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

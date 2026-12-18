@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-alt-href="/detect/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','en');document.cookie='ncn_lang=en;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Screen, browser, sensor and network checks: refresh rate, dead pixels, feature support and benchmarks, all local.">
+  
+  <title>Diagnostics | netcn Tools</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn Tools">
+  <link rel="canonical" href="https://tools.netcn.org/en/detect/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/detect/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/detect/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/detect/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn Tools">
+  <meta property="og:title" content="Diagnostics | netcn Tools">
+  <meta property="og:description" content="Screen, browser, sensor and network checks: refresh rate, dead pixels, feature support and benchmarks, all local.">
+  <meta property="og:url" content="https://tools.netcn.org/en/detect/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Diagnostics | netcn Tools">
+  <meta name="twitter:description" content="Screen, browser, sensor and network checks: refresh rate, dead pixels, feature support and benchmarks, all local.">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn Tools","url":"https://tools.netcn.org/","inLanguage":"en"}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn site navigation">
+  <a class="nc-brand" href="/en/" aria-label="Back to home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Tools</span></a>
+  <nav class="nc-sw" aria-label="netcn sites"><a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a></nav>
+  <form class="nc-search has-icon" action="/en/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="Search tools..." aria-label="Search">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/en/about/">About</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to Chinese">ZH</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="Tool categories"><div class="nc-subnav-inner">
+<a href="/en/money/">Money</a><a href="/en/time/">Time</a><a href="/en/body/">Body</a><a href="/en/units/">Measure</a><a href="/en/sizes/">Sizes</a><a href="/en/text/">Text</a><a href="/en/files/">Files</a><a href="/en/life/">Life</a><a href="/en/study/">Study</a><a href="/en/fun/">Fun</a><a href="/en/detect/" aria-current="page">Diagnostics</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="/en/">Home</a><span class="sep">/</span><span>Diagnostics</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">HUB</p>
+  <h1>Diagnostics</h1>
+  <p class="lead">Screen, browser, sensor and network checks: refresh rate, dead pixels, feature support and benchmarks, all local.</p>
+  <div class="meta-row"><span class="chip">23 live</span><span class="chip">Local calculation</span><span class="chip">Updated 2026-12-07</span></div>
+</header>
+<div class="tool-grid"><a class="tool-card" href="/en/detect/screen-refresh/">
+  <h3>Screen Refresh Rate</h3><p>Measure the screen refresh rate (Hz) with requestAnimationFrame.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/screen-dead-pixel/">
+  <h3>Dead Pixel Test</h3><p>Full-screen solid colors to spot dead, stuck and dark pixels.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/screen-response/">
+  <h3>Response Time Test</h3><p>Scrolling stripes to estimate screen response time and motion blur.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-info/">
+  <h3>Browser Info</h3><p>Show browser, engine, OS, language, screen and hardware concurrency.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-features/">
+  <h3>Feature Support</h3><p>Check support for WebGL, WebGPU, WebRTC, Service Workers and more.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-perf/">
+  <h3>Performance Benchmark</h3><p>Lightweight JS benchmark: integer/float math, strings and array ops timing.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-light/">
+  <h3>Ambient Light Sensor</h3><p>Read ambient light sensor illuminance (lux) in real time on supported devices.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-device-motion/">
+  <h3>Device Motion</h3><p>Read gyroscope and accelerometer data: tilt, rotation, acceleration.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-battery/">
+  <h3>Battery Status</h3><p>Read battery level, charging state and estimated time (Battery Status API).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/sensor-network/">
+  <h3>Network Status</h3><p>Show online state, connection type and downlink estimate (Network Information API).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/screen-dpi/">
+  <h3>Screen DPI</h3><p>Compute physical screen DPI/PPI (requires the physical size).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/browser-storage/">
+  <h3>Storage Estimate</h3><p>Show storage quota and usage (StorageManager.estimate).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-ping/">
+  <h3>Network Latency</h3><p>Ping public endpoints to measure latency (degrades visibly on failure).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-dns/">
+  <h3>DNS Resolution</h3><p>Test domain resolution via public DNS-over-HTTPS.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-ipv/">
+  <h3>IP &amp; Connection</h3><p>Look up public IP, connection type and ISP via public API.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-https/">
+  <h3>HTTPS &amp; Certificate</h3><p>Show the page's HTTPS status and certificate info.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-speed/">
+  <h3>Download Speed</h3><p>Download a public test file to measure speed (degrades visibly on failure).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-webrtc/">
+  <h3>WebRTC Leak</h3><p>Check whether WebRTC exposes local/private IPs.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/net-connectivity/">
+  <h3>Connectivity</h3><p>Probe multiple public endpoints and summarize reachability.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-frame-rate/">
+  <h3>Frame Rate Monitor</h3><p>Monitor the page's rendering frame rate (FPS) in real time.</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-memory/">
+  <h3>Memory Usage</h3><p>Monitor JS heap memory (when Chrome/Edge support it).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-long-task/">
+  <h3>Long Task Monitor</h3><p>Monitor tasks over 50ms (PerformanceObserver).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/en/detect/perf-nav-timing/">
+  <h3>Page Load Timing</h3><p>Show navigation timing (DNS/TCP/TTFB/render complete).</p>
+  <div class="tool-foot"><span class="badge live">Live</span><span class="tool-arrow">→</span></div>
+</a></div>
+
+
+
+<section class="card content-card" style="margin-top:18px">
+  <div class="card-kicker">RELATED</div>
+  <h2>Other categories</h2>
+  <div class="related-grid"><a class="related-link" href="/en/money/"><span>Money</span><span class="code">HUB</span></a><a class="related-link" href="/en/time/"><span>Time</span><span class="code">HUB</span></a><a class="related-link" href="/en/body/"><span>Body</span><span class="code">HUB</span></a><a class="related-link" href="/en/units/"><span>Measure</span><span class="code">HUB</span></a></div>
+</section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn sites">
+<a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a>
+  </nav>
+  <span class="nc-foot-note">Content CC BY 4.0 · Code MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">Disclaimer</a>
+  <span class="nc-foot-site">Tools · local processing</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

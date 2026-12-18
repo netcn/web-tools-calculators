@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/money/tax/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="输入金额、税率和计算方向：给不含税价加税，或从含税价倒推税额。适合报价、发票、跨境购物和 VAT 比较；结果保留两位小数。">
+  
+  <title>含税 / 不含税 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/money/tax/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/money/tax/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/money/tax/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/money/tax/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="含税 / 不含税 | netcn 工具">
+  <meta property="og:description" content="输入金额、税率和计算方向：给不含税价加税，或从含税价倒推税额。适合报价、发票、跨境购物和 VAT 比较；结果保留两位小数。">
+  <meta property="og:url" content="https://tools.netcn.org/money/tax/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="含税 / 不含税 | netcn 工具">
+  <meta name="twitter:description" content="输入金额、税率和计算方向：给不含税价加税，或从含税价倒推税额。适合报价、发票、跨境购物和 VAT 比较；结果保留两位小数。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"含税 / 不含税 | netcn 工具","description":"输入金额、税率和计算方向：给不含税价加税，或从含税价倒推税额。适合报价、发票、跨境购物和 VAT 比较；结果保留两位小数。","url":"https://tools.netcn.org/money/tax/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"算钱","item":"https://tools.netcn.org/money/"},{"@type":"ListItem","position":3,"name":"含税 / 不含税","item":"https://tools.netcn.org/money/tax/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"含税价怎么倒推税额？","acceptedAnswer":{"@type":"Answer","text":"税额 = 含税价 × 税率 ÷ (1 + 税率)。"}},{"@type":"Question","name":"13% 税率怎么输入？","acceptedAnswer":{"@type":"Answer","text":"输入 13；工具按百分比计算。"}},{"@type":"Question","name":"结果为什么和发票差几分钱？","acceptedAnswer":{"@type":"Answer","text":"实际发票可能按行项目或特定规则四舍五入，本工具只在总额层面计算。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/" aria-current="page">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/money/">算钱</a><span class="sep">/</span><span>含税 / 不含税</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">计算器</p>
+  <h1>含税 / 不含税</h1>
+  <p class="lead">输入金额、税率和计算方向：给不含税价加税，或从含税价倒推税额。适合报价、发票、跨境购物和 VAT 比较；结果保留两位小数。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="calc-warning">财务提示：结果仅供参考，不构成投资、税务、信贷或财务建议；实际利率、费用、税费与还款安排以银行、税务机关或持牌专业人士为准。</div>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-calc-tool="tax">
+  <div class="card-kicker">计算器</div>
+  <h2>含税与不含税互换</h2>
+  <div class="calc-form cols-2">
+    <div class="field"><label for="taxAmount">金额</label><div class="input-row"><input id="taxAmount" type="number" inputmode="decimal" min="0" step="any" value="100"></div></div>
+    <div class="field"><label for="taxRate">税率（%）</label><div class="input-row"><input id="taxRate" type="number" inputmode="decimal" min="0" step="0.1" value="13"></div></div>
+    <div class="field"><label for="taxMode">计算方向</label><div class="input-row"><select id="taxMode"><option value="add">不含税 → 含税</option><option value="remove">含税 → 不含税</option></select></div></div>
+  </div>
+  <div class="calc-error" id="taxError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big"><strong id="taxValue">—</strong><span>税额</span></div>
+    <div class="calc-stats">
+      <div><span>不含税价</span><strong id="taxNet">—</strong></div>
+      <div><span>含税价</span><strong id="taxGross">—</strong></div>
+      <div><span>税率</span><strong id="taxRateOut">—</strong></div>
+    </div>
+  </div>
+  <script type="application/json" id="calc-config">{"tool":"tax"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>不同国家和商品的税率不同，可能有多个档位、免税额和四舍五入规则；本工具按单一税率线性计算。含税价倒推时，税额 = 含税价 × 税率 ÷ (1 + 税率)，不是直接乘税率。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>VAT/GST arithmetic</li><li>tax-inclusive pricing conventions</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么算</div><h2>使用提示</h2><p>不同国家和商品的税率不同，可能有多个档位、免税额和四舍五入规则；本工具按单一税率线性计算。含税价倒推时，税额 = 含税价 × 税率 ÷ (1 + 税率)，不是直接乘税率。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>含税价怎么倒推税额？</summary>
+  <p>税额 = 含税价 × 税率 ÷ (1 + 税率)。</p>
+</details><details>
+  <summary>13% 税率怎么输入？</summary>
+  <p>输入 13；工具按百分比计算。</p>
+</details><details>
+  <summary>结果为什么和发票差几分钱？</summary>
+  <p>实际发票可能按行项目或特定规则四舍五入，本工具只在总额层面计算。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/money/loan/"><span>贷款 / 房贷</span><span class="code">CALC</span></a><a class="related-link" href="/money/compound/"><span>复利 / 存款</span><span class="code">CALC</span></a><a class="related-link" href="/money/discount/"><span>折扣 / 满减 / AA</span><span class="code">CALC</span></a><a class="related-link" href="/money/unit-price/"><span>单位价格比较</span><span class="code">CALC</span></a><a class="related-link" href="/money/tip/"><span>小费计算</span><span class="code">CALC</span></a><a class="related-link" href="/money/savings-goal/"><span>存款目标</span><span class="code">CALC</span></a><a class="related-link" href="/money/installment/"><span>分期付款</span><span class="code">CALC</span></a><a class="related-link" href="/money/cagr/"><span>年复合增长率</span><span class="code">CALC</span></a><a class="related-link" href="/money/inflation/"><span>通胀 / 购买力</span><span class="code">CALC</span></a><a class="related-link" href="/money/roi/"><span>ROI 投资回报率</span><span class="code">CALC</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/calc-core.js?v=20261218a2"></script>
+<script src="/assets/calc-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

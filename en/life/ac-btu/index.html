@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-alt-href="/life/ac-btu/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','en');document.cookie='ncn_lang=en;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Enter room area, ceiling height, floor level, sun exposure and occupants to estimate required cooling capacity in BTU/h, approximate horsepower and kW, with a suggested range. Useful for choosing a wall or floor unit; results are a first pass, since insulation, glazing, appliances and local climate also matter.">
+  
+  <title>AC Size (BTU) | netcn Tools</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn Tools">
+  <link rel="canonical" href="https://tools.netcn.org/en/life/ac-btu/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/life/ac-btu/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/life/ac-btu/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/life/ac-btu/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn Tools">
+  <meta property="og:title" content="AC Size (BTU) | netcn Tools">
+  <meta property="og:description" content="Enter room area, ceiling height, floor level, sun exposure and occupants to estimate required cooling capacity in BTU/h, approximate horsepower and kW, with a suggested range. Useful for choosing a wall or floor unit; results are a first pass, since insulation, glazing, appliances and local climate also matter.">
+  <meta property="og:url" content="https://tools.netcn.org/en/life/ac-btu/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AC Size (BTU) | netcn Tools">
+  <meta name="twitter:description" content="Enter room area, ceiling height, floor level, sun exposure and occupants to estimate required cooling capacity in BTU/h, approximate horsepower and kW, with a suggested range. Useful for choosing a wall or floor unit; results are a first pass, since insulation, glazing, appliances and local climate also matter.">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn Tools","url":"https://tools.netcn.org/","inLanguage":"en"},{"@type":"WebApplication","name":"AC Size (BTU) | netcn Tools","description":"Enter room area, ceiling height, floor level, sun exposure and occupants to estimate required cooling capacity in BTU/h, approximate horsepower and kW, with a suggested range. Useful for choosing a wall or floor unit; results are a first pass, since insulation, glazing, appliances and local climate also matter.","url":"https://tools.netcn.org/en/life/ac-btu/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/en/en/"},{"@type":"ListItem","position":2,"name":"Life","item":"https://tools.netcn.org/en/en/life/"},{"@type":"ListItem","position":3,"name":"AC Size (BTU)","item":"https://tools.netcn.org/en/en/life/ac-btu/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many BTU is one horsepower?","acceptedAnswer":{"@type":"Answer","text":"About 8,500–9,000 BTU/h, depending on the model's rating."}},{"@type":"Question","name":"How much should I add for a top floor or west sun?","acceptedAnswer":{"@type":"Answer","text":"The tool adds 10% for a top floor and 15% for strong sun; add more if needed."}},{"@type":"Question","name":"Is a bigger unit always better?","acceptedAnswer":{"@type":"Answer","text":"Oversizing causes short cycling and poor dehumidification; match the load instead."}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn site navigation">
+  <a class="nc-brand" href="/en/" aria-label="Back to home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Tools</span></a>
+  <nav class="nc-sw" aria-label="netcn sites"><a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a></nav>
+  <form class="nc-search has-icon" action="/en/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="Search tools..." aria-label="Search">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/en/about/">About</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to Chinese">ZH</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="Tool categories"><div class="nc-subnav-inner">
+<a href="/en/money/">Money</a><a href="/en/time/">Time</a><a href="/en/body/">Body</a><a href="/en/units/">Measure</a><a href="/en/sizes/">Sizes</a><a href="/en/text/">Text</a><a href="/en/files/">Files</a><a href="/en/life/" aria-current="page">Life</a><a href="/en/study/">Study</a><a href="/en/fun/">Fun</a><a href="/en/detect/">Diagnostics</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="/en/">Home</a><span class="sep">/</span><a href="/en/life/">Life</a><span class="sep">/</span><span>AC Size (BTU)</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">CALCULATOR</p>
+  <h1>AC Size (BTU)</h1>
+  <p class="lead">Enter room area, ceiling height, floor level, sun exposure and occupants to estimate required cooling capacity in BTU/h, approximate horsepower and kW, with a suggested range. Useful for choosing a wall or floor unit; results are a first pass, since insulation, glazing, appliances and local climate also matter.</p>
+  <div class="meta-row"><span class="chip">Local calculation</span><span class="chip">No upload</span><span class="chip">Updated 2026-12-07</span></div>
+</header>
+<div class="calc-warning">General note: results are estimates for reference only. For construction, renovation, diet or other real-world decisions, follow local codes and original documents, and consult a qualified professional.</div>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-calc-tool="ac-btu">
+  <div class="card-kicker">CALCULATOR</div>
+  <h2>Estimate cooling capacity</h2>
+  <div class="calc-form cols-2"><div class="field"><label for="acArea">Room area (m²)</label><div class="input-row"><input id="acArea" type="number" inputmode="decimal" min="1" step="0.5" value="20"></div></div><div class="field"><label for="acHeight">Ceiling height (m)</label><div class="input-row"><input id="acHeight" type="number" inputmode="decimal" min="2" max="6" step="0.1" value="2.8"></div></div><div class="field"><label for="acFloor">Floor level</label><div class="input-row"><select id="acFloor"><option value="top">Top floor</option><option value="middle" selected>Middle floor</option><option value="ground">Ground floor</option></select></div></div><div class="field"><label for="acSun">Sun exposure</label><div class="input-row"><select id="acSun"><option value="strong">Strong (west sun / large glass)</option><option value="normal" selected>Normal</option><option value="shaded">Shaded</option></select></div></div><div class="field"><label for="acPeople">Occupants</label><div class="input-row"><input id="acPeople" type="number" inputmode="decimal" min="1" max="20" step="1" value="2"></div></div></div>
+  <div class="calc-error" id="ac-btuError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big"><strong id="acBtu">—</strong><span>BTU/h</span></div>
+    <div class="calc-stats"><div><span>Approx. HP</span><strong id="acHp">—</strong></div><div><span>Cooling power</span><strong id="acKw">—</strong></div><div><span>Tons</span><strong id="acTons">—</strong></div><div><span>Suggested range</span><strong id="acRange">—</strong></div></div>
+  </div>
+  
+  <script type="application/json" id="calc-config">{"tool":"ac-btu"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">NOTES</div><h2>Good to know</h2><p>The rule of thumb starts around 600 BTU/h per m² (about 175 W/m²), then adjusts for ceiling height, top floor, strong sun and extra people; 1 HP is roughly 2,500 W (about 8,500–9,000 BTU/h). Poor insulation, floor-to-ceiling glazing, open kitchens and gatherings need more headroom. Installation and piping also affect real performance.</p></section><section class="card card-pad"><div class="card-kicker">SOURCES</div><h2>Data basis</h2><ul class="source-list"><li>common cooling-load rule of thumb (about 600 BTU/h per m²)</li><li>approximate 1 HP = 2,500 W cooling capacity</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">HOW IT WORKS</div><h2>Good to know</h2><p>The rule of thumb starts around 600 BTU/h per m² (about 175 W/m²), then adjusts for ceiling height, top floor, strong sun and extra people; 1 HP is roughly 2,500 W (about 8,500–9,000 BTU/h). Poor insulation, floor-to-ceiling glazing, open kitchens and gatherings need more headroom. Installation and piping also affect real performance.</p></section>
+  <section class="card content-card faq"><div class="card-kicker">FAQ</div><h2>You may also ask</h2><div class="faq"><details open>
+  <summary>How many BTU is one horsepower?</summary>
+  <p>About 8,500–9,000 BTU/h, depending on the model's rating.</p>
+</details><details>
+  <summary>How much should I add for a top floor or west sun?</summary>
+  <p>The tool adds 10% for a top floor and 15% for strong sun; add more if needed.</p>
+</details><details>
+  <summary>Is a bigger unit always better?</summary>
+  <p>Oversizing causes short cycling and poor dehumidification; match the load instead.</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/en/life/paint/"><span>Paint Calculator</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/electricity/"><span>Electricity Cost</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/fuel-cost/"><span>Fuel Cost Calculator</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/tile/"><span>Tile Calculator</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/wallpaper/"><span>Wallpaper Calculator</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/floor/"><span>Flooring Calculator</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/coffee/"><span>Coffee Ratio</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/recipe/"><span>Recipe Scaler</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/oven/"><span>Oven Temperature</span><span class="code">CALC</span></a><a class="related-link" href="/en/life/curtain/"><span>Curtain Fabric</span><span class="code">CALC</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn sites">
+<a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a>
+  </nav>
+  <span class="nc-foot-note">Content CC BY 4.0 · Code MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">Disclaimer</a>
+  <span class="nc-foot-site">Tools · local processing</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/calc-core.js?v=20261218a2"></script>
+<script src="/assets/calc-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

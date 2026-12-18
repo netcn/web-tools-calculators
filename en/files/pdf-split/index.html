@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-alt-href="/files/pdf-split/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','en');document.cookie='ncn_lang=en;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose a PDF and enter a page range such as 2-5 or 1,3,7 to extract a new PDF and download it. Useful for pulling chapters, invoices or signature pages out of a large file; processing is local.">
+  
+  <title>PDF Split / Extract | netcn Tools</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn Tools">
+  <link rel="canonical" href="https://tools.netcn.org/en/files/pdf-split/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/files/pdf-split/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/files/pdf-split/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/files/pdf-split/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn Tools">
+  <meta property="og:title" content="PDF Split / Extract | netcn Tools">
+  <meta property="og:description" content="Choose a PDF and enter a page range such as 2-5 or 1,3,7 to extract a new PDF and download it. Useful for pulling chapters, invoices or signature pages out of a large file; processing is local.">
+  <meta property="og:url" content="https://tools.netcn.org/en/files/pdf-split/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="PDF Split / Extract | netcn Tools">
+  <meta name="twitter:description" content="Choose a PDF and enter a page range such as 2-5 or 1,3,7 to extract a new PDF and download it. Useful for pulling chapters, invoices or signature pages out of a large file; processing is local.">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn Tools","url":"https://tools.netcn.org/","inLanguage":"en"},{"@type":"WebApplication","name":"PDF Split / Extract | netcn Tools","description":"Choose a PDF and enter a page range such as 2-5 or 1,3,7 to extract a new PDF and download it. Useful for pulling chapters, invoices or signature pages out of a large file; processing is local.","url":"https://tools.netcn.org/en/files/pdf-split/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/en/en/"},{"@type":"ListItem","position":2,"name":"Files","item":"https://tools.netcn.org/en/en/files/"},{"@type":"ListItem","position":3,"name":"PDF Split / Extract","item":"https://tools.netcn.org/en/en/files/pdf-split/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I extract pages 3 to 5?","acceptedAnswer":{"@type":"Answer","text":"Enter 3-5 and click extract to get a new PDF with those three pages."}},{"@type":"Question","name":"Can I extract non-consecutive pages?","acceptedAnswer":{"@type":"Answer","text":"Yes, separate with commas, such as 1,3,7, or combine ranges like 2-5,9."}},{"@type":"Question","name":"Is the original modified?","acceptedAnswer":{"@type":"Answer","text":"No. The tool only creates a new PDF; the original stays unchanged."}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn site navigation">
+  <a class="nc-brand" href="/en/" aria-label="Back to home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Tools</span></a>
+  <nav class="nc-sw" aria-label="netcn sites"><a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a></nav>
+  <form class="nc-search has-icon" action="/en/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="Search tools..." aria-label="Search">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/en/about/">About</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to Chinese">ZH</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="Tool categories"><div class="nc-subnav-inner">
+<a href="/en/money/">Money</a><a href="/en/time/">Time</a><a href="/en/body/">Body</a><a href="/en/units/">Measure</a><a href="/en/sizes/">Sizes</a><a href="/en/text/">Text</a><a href="/en/files/" aria-current="page">Files</a><a href="/en/life/">Life</a><a href="/en/study/">Study</a><a href="/en/fun/">Fun</a><a href="/en/detect/">Diagnostics</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="/en/">Home</a><span class="sep">/</span><a href="/en/files/">Files</a><span class="sep">/</span><span>PDF Split / Extract</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">FILE TOOL</p>
+  <h1>PDF Split / Extract</h1>
+  <p class="lead">Choose a PDF and enter a page range such as 2-5 or 1,3,7 to extract a new PDF and download it. Useful for pulling chapters, invoices or signature pages out of a large file; processing is local.</p>
+  <div class="meta-row"><span class="chip">Local processing</span><span class="chip">No upload</span><span class="chip">Updated 2026-12-07</span></div>
+</header>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-pdf-tool="pdf-split">
+  <div class="card-kicker">PDF TOOL</div>
+  <h2>Files are processed locally</h2>
+  <label class="file-drop"><input id="pdfFile" type="file" accept="application/pdf"><span class="file-drop-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 15 3-3 2 2 3-4 2 5"/></svg></span><strong>Choose a PDF</strong><span>PDF file · no upload</span></label><p class="calc-note" id="pdfMeta">No file selected</p>
+    <div class="calc-form cols-2"><div class="field"><label for="pdfRange">Page range (e.g. 2-5 or 1,3,7)</label><div class="input-row"><input id="pdfRange" type="text" placeholder="2-5"></div></div><div class="field"><label>&nbsp;</label><button class="btn btn-primary" id="pdfRun" type="button">Extract pages</button></div></div>
+  <div class="calc-error" id="pdfError" hidden></div>
+  <div class="converter-foot"><div class="formula" id="pdfOutMeta">—</div><button class="btn" id="pdfDownload" type="button" disabled>Download PDF</button></div>
+  <script type="application/json" id="pdf-config">{"tool":"pdf-split","lib":"/assets/vendor/pdf-lib.min.js?v=20261218a2"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">NOTES</div><h2>Good to know</h2><p>Page numbers start at 1, not 0. Out-of-range pages are ignored; if no valid pages remain, the tool reports an error. Splitting does not modify the original, and encrypted PDFs may not load.</p></section><section class="card card-pad"><div class="card-kicker">SOURCES</div><h2>Data basis</h2><ul class="source-list"><li>pdf-lib (MIT)</li><li>PDF page indexing</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">HOW IT WORKS</div><h2>Good to know</h2><p>Page numbers start at 1, not 0. Out-of-range pages are ignored; if no valid pages remain, the tool reports an error. Splitting does not modify the original, and encrypted PDFs may not load.</p></section>
+  <section class="card content-card faq"><div class="card-kicker">FAQ</div><h2>You may also ask</h2><div class="faq"><details open>
+  <summary>How do I extract pages 3 to 5?</summary>
+  <p>Enter 3-5 and click extract to get a new PDF with those three pages.</p>
+</details><details>
+  <summary>Can I extract non-consecutive pages?</summary>
+  <p>Yes, separate with commas, such as 1,3,7, or combine ranges like 2-5,9.</p>
+</details><details>
+  <summary>Is the original modified?</summary>
+  <p>No. The tool only creates a new PDF; the original stays unchanged.</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/en/files/pdf-merge/"><span>PDF Merge</span><span class="code">PDF</span></a><a class="related-link" href="/en/files/pdf-rotate/"><span>PDF Rotate</span><span class="code">PDF</span></a><a class="related-link" href="/en/files/pdf-remove-pages/"><span>Remove PDF Pages</span><span class="code">PDF</span></a><a class="related-link" href="/en/files/image-to-pdf/"><span>Images to PDF</span><span class="code">PDF</span></a><a class="related-link" href="/en/files/pdf-page-numbers/"><span>PDF Page Numbers</span><span class="code">PDF</span></a><a class="related-link" href="/en/files/pdf-watermark/"><span>PDF Watermark</span><span class="code">PDF</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn sites">
+<a href="https://netcn.org/" data-nc-to="nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft">Software</a><a href="/en/" data-nc-to="tools" aria-current="page">Tools</a><a href="https://res.netcn.org/en/" data-nc-to="res">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game">Games</a>
+  </nav>
+  <span class="nc-foot-note">Content CC BY 4.0 · Code MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">Disclaimer</a>
+  <span class="nc-foot-site">Tools · local processing</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/pdf-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

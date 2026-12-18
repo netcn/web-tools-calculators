@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/life/ac-btu/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="输入房间面积、层高、楼层、日照和人数，估算所需制冷量（BTU/h）、约合匹数和 kW，并给出建议区间。适合选购挂机或柜机；结果只作初筛，实际负荷还受保温、窗户、电器和当地气候影响。">
+  
+  <title>空调匹数 / BTU | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/life/ac-btu/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/life/ac-btu/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/life/ac-btu/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/life/ac-btu/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="空调匹数 / BTU | netcn 工具">
+  <meta property="og:description" content="输入房间面积、层高、楼层、日照和人数，估算所需制冷量（BTU/h）、约合匹数和 kW，并给出建议区间。适合选购挂机或柜机；结果只作初筛，实际负荷还受保温、窗户、电器和当地气候影响。">
+  <meta property="og:url" content="https://tools.netcn.org/life/ac-btu/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="空调匹数 / BTU | netcn 工具">
+  <meta name="twitter:description" content="输入房间面积、层高、楼层、日照和人数，估算所需制冷量（BTU/h）、约合匹数和 kW，并给出建议区间。适合选购挂机或柜机；结果只作初筛，实际负荷还受保温、窗户、电器和当地气候影响。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"空调匹数 / BTU | netcn 工具","description":"输入房间面积、层高、楼层、日照和人数，估算所需制冷量（BTU/h）、约合匹数和 kW，并给出建议区间。适合选购挂机或柜机；结果只作初筛，实际负荷还受保温、窗户、电器和当地气候影响。","url":"https://tools.netcn.org/life/ac-btu/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"生活 / 家居 / 烹饪","item":"https://tools.netcn.org/life/"},{"@type":"ListItem","position":3,"name":"空调匹数 / BTU","item":"https://tools.netcn.org/life/ac-btu/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1 匹等于多少 BTU？","acceptedAnswer":{"@type":"Answer","text":"约 8500–9000 BTU/h，实际机型标称值不同。"}},{"@type":"Question","name":"顶楼和西晒要加多少？","acceptedAnswer":{"@type":"Answer","text":"本工具给顶楼 +10%、强日照 +15%，可按实际再加。"}},{"@type":"Question","name":"买大一点更好吗？","acceptedAnswer":{"@type":"Answer","text":"过大会频繁启停、除湿差；按负荷选合适匹数更稳。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/" aria-current="page">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/life/">生活 / 家居 / 烹饪</a><span class="sep">/</span><span>空调匹数 / BTU</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">计算器</p>
+  <h1>空调匹数 / BTU</h1>
+  <p class="lead">输入房间面积、层高、楼层、日照和人数，估算所需制冷量（BTU/h）、约合匹数和 kW，并给出建议区间。适合选购挂机或柜机；结果只作初筛，实际负荷还受保温、窗户、电器和当地气候影响。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="calc-warning">生活提示：结果仅供参考，不构成专业意见；装修、工程、饮食等实际决策请遵循当地规范、原始资料并咨询有资质专业人士。</div>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-calc-tool="ac-btu">
+  <div class="card-kicker">计算器</div>
+  <h2>估算空调制冷量</h2>
+  <div class="calc-form cols-2"><div class="field"><label for="acArea">房间面积（m²）</label><div class="input-row"><input id="acArea" type="number" inputmode="decimal" min="1" step="0.5" value="20"></div></div><div class="field"><label for="acHeight">层高（m）</label><div class="input-row"><input id="acHeight" type="number" inputmode="decimal" min="2" max="6" step="0.1" value="2.8"></div></div><div class="field"><label for="acFloor">楼层</label><div class="input-row"><select id="acFloor"><option value="top">顶楼</option><option value="middle" selected>中间层</option><option value="ground">底层</option></select></div></div><div class="field"><label for="acSun">日照</label><div class="input-row"><select id="acSun"><option value="strong">强（西晒/大窗）</option><option value="normal" selected>一般</option><option value="shaded">遮阴</option></select></div></div><div class="field"><label for="acPeople">常驻人数</label><div class="input-row"><input id="acPeople" type="number" inputmode="decimal" min="1" max="20" step="1" value="2"></div></div></div>
+  <div class="calc-error" id="ac-btuError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big"><strong id="acBtu">—</strong><span>BTU/h</span></div>
+    <div class="calc-stats"><div><span>约合匹数</span><strong id="acHp">—</strong></div><div><span>制冷功率</span><strong id="acKw">—</strong></div><div><span>冷吨</span><strong id="acTons">—</strong></div><div><span>建议区间</span><strong id="acRange">—</strong></div></div>
+  </div>
+  
+  <script type="application/json" id="calc-config">{"tool":"ac-btu"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>常用估算按每平方米约 600 BTU/h（约 175 W/m²），再按层高、顶楼、西晒和人数修正；1 匹约为 2500 W 制冷量（约 8500–9000 BTU/h）。房间保温差、落地窗、开放式厨房和多人聚会需要更大余量。安装和配管也会影响实际效果。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>common cooling-load rule of thumb (about 600 BTU/h per m²)</li><li>approximate 1 HP = 2,500 W cooling capacity</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么算</div><h2>使用提示</h2><p>常用估算按每平方米约 600 BTU/h（约 175 W/m²），再按层高、顶楼、西晒和人数修正；1 匹约为 2500 W 制冷量（约 8500–9000 BTU/h）。房间保温差、落地窗、开放式厨房和多人聚会需要更大余量。安装和配管也会影响实际效果。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>1 匹等于多少 BTU？</summary>
+  <p>约 8500–9000 BTU/h，实际机型标称值不同。</p>
+</details><details>
+  <summary>顶楼和西晒要加多少？</summary>
+  <p>本工具给顶楼 +10%、强日照 +15%，可按实际再加。</p>
+</details><details>
+  <summary>买大一点更好吗？</summary>
+  <p>过大会频繁启停、除湿差；按负荷选合适匹数更稳。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/life/paint/"><span>涂料用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/electricity/"><span>电费计算</span><span class="code">CALC</span></a><a class="related-link" href="/life/fuel-cost/"><span>油费计算</span><span class="code">CALC</span></a><a class="related-link" href="/life/tile/"><span>瓷砖用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/wallpaper/"><span>壁纸用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/floor/"><span>地板用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/coffee/"><span>咖啡比例</span><span class="code">CALC</span></a><a class="related-link" href="/life/recipe/"><span>食谱缩放</span><span class="code">CALC</span></a><a class="related-link" href="/life/oven/"><span>烤箱温度</span><span class="code">CALC</span></a><a class="related-link" href="/life/curtain/"><span>窗帘用料</span><span class="code">CALC</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/calc-core.js?v=20261218a2"></script>
+<script src="/assets/calc-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

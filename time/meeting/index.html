@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/time/meeting/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="选定日期、时间和基准时区，一次查看上海、香港、东京、新加坡、迪拜、伦敦、巴黎、纽约、洛杉矶和悉尼的当地时间。9:00–18:00 会高亮显示，方便快速判断哪些城市在工作时间。">
+  
+  <title>会议时间 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/time/meeting/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/time/meeting/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/time/meeting/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/time/meeting/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="会议时间 | netcn 工具">
+  <meta property="og:description" content="选定日期、时间和基准时区，一次查看上海、香港、东京、新加坡、迪拜、伦敦、巴黎、纽约、洛杉矶和悉尼的当地时间。9:00–18:00 会高亮显示，方便快速判断哪些城市在工作时间。">
+  <meta property="og:url" content="https://tools.netcn.org/time/meeting/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="会议时间 | netcn 工具">
+  <meta name="twitter:description" content="选定日期、时间和基准时区，一次查看上海、香港、东京、新加坡、迪拜、伦敦、巴黎、纽约、洛杉矶和悉尼的当地时间。9:00–18:00 会高亮显示，方便快速判断哪些城市在工作时间。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"会议时间 | netcn 工具","description":"选定日期、时间和基准时区，一次查看上海、香港、东京、新加坡、迪拜、伦敦、巴黎、纽约、洛杉矶和悉尼的当地时间。9:00–18:00 会高亮显示，方便快速判断哪些城市在工作时间。","url":"https://tools.netcn.org/time/meeting/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Time","item":"https://tools.netcn.org/time/"},{"@type":"ListItem","position":3,"name":"会议时间","item":"https://tools.netcn.org/time/meeting/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"怎么找跨时区的共同时间？","acceptedAnswer":{"@type":"Answer","text":"先选一个对多数人合理的基准时间，再看表格中哪些城市落在 9:00–18:00；必要时接受一个城市早一点或晚一点。"}},{"@type":"Question","name":"为什么日期会变成前一天或后一天？","acceptedAnswer":{"@type":"Answer","text":"时差跨过午夜时，当地时间会进入相邻日期；表格会用“次日/前一日”标记。"}},{"@type":"Question","name":"印度、伊朗这类半小时时区支持吗？","acceptedAnswer":{"@type":"Answer","text":"本页固定城市列表不含半小时时区，但时区换算页支持任意 IANA 时区，包括 UTC+5:30 和 UTC+3:30。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/" aria-current="page">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/time/">算时间</a><span class="sep">/</span><span>会议时间</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">日期时间</p>
+  <h1>会议时间</h1>
+  <p class="lead">选定日期、时间和基准时区，一次查看上海、香港、东京、新加坡、迪拜、伦敦、巴黎、纽约、洛杉矶和悉尼的当地时间。9:00–18:00 会高亮显示，方便快速判断哪些城市在工作时间。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-time-tool="meeting">
+  <div class="card-kicker">计算器</div>
+  <h2>10 个城市一起看</h2>
+  <div class="calc-form cols-3">
+    <div class="field"><label for="meetingDate">日期</label><div class="input-row"><input id="meetingDate" type="date"></div></div>
+    <div class="field"><label for="meetingTime">基准时间</label><div class="input-row"><input id="meetingTime" type="time"></div></div>
+    <div class="field"><label for="meetingBase">基准时区</label><div class="input-row"><select id="meetingBase"></select></div></div>
+  </div>
+  <div class="calc-error" id="meetingError" hidden></div>
+  <div class="calc-summary"><span>工作时间城市</span><strong id="meetingCount">—</strong></div>
+  <div class="table-wrap"><table class="data-table meeting-table">
+    <thead><tr><th>城市</th><th>当地时间</th><th>日期</th><th>状态</th></tr></thead>
+    <tbody id="meetingBody"><tr><td colspan="4">—</td></tr></tbody>
+  </table></div>
+  <p class="calc-note" id="meetingNote"></p>
+  <script type="application/json" id="time-config">{"tool":"meeting"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>高亮只代表 9:00–18:00 这个常用工作时段，不代表所有人都方便；午休、通勤和个人安排仍需确认。城市是否实行夏令时会影响结果，工具会按所选日期自动处理。跨日期时会在时间旁标出“次日”或“前一日”。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>IANA Time Zone Database</li><li>ECMAScript Intl.DateTimeFormat</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么用</div><h2>怎么看结果</h2><p>高亮只代表 9:00–18:00 这个常用工作时段，不代表所有人都方便；午休、通勤和个人安排仍需确认。城市是否实行夏令时会影响结果，工具会按所选日期自动处理。跨日期时会在时间旁标出“次日”或“前一日”。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>怎么找跨时区的共同时间？</summary>
+  <p>先选一个对多数人合理的基准时间，再看表格中哪些城市落在 9:00–18:00；必要时接受一个城市早一点或晚一点。</p>
+</details><details>
+  <summary>为什么日期会变成前一天或后一天？</summary>
+  <p>时差跨过午夜时，当地时间会进入相邻日期；表格会用“次日/前一日”标记。</p>
+</details><details>
+  <summary>印度、伊朗这类半小时时区支持吗？</summary>
+  <p>本页固定城市列表不含半小时时区，但时区换算页支持任意 IANA 时区，包括 UTC+5:30 和 UTC+3:30。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/time/date-diff/"><span>日期间隔</span><span class="code">TIME</span></a><a class="related-link" href="/time/age/"><span>年龄计算</span><span class="code">TIME</span></a><a class="related-link" href="/time/timezone/"><span>时区换算</span><span class="code">TIME</span></a><a class="related-link" href="/time/countdown/"><span>倒计时</span><span class="code">TIME</span></a><a class="related-link" href="/time/timestamp/"><span>Unix 时间戳</span><span class="code">TIME</span></a><a class="related-link" href="/time/week/"><span>周数计算</span><span class="code">TIME</span></a><a class="related-link" href="/time/day-of-year/"><span>一年第几天</span><span class="code">TIME</span></a><a class="related-link" href="/time/date-add/"><span>日期加减</span><span class="code">TIME</span></a><a class="related-link" href="/time/duration/"><span>时间间隔</span><span class="code">TIME</span></a><a class="related-link" href="/time/lunar-calendar/"><span>农历/节气</span><span class="code">TIME</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/time-core.js?v=20261218a2"></script>
+<script src="/assets/time.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

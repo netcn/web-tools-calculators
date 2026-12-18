@@ -1,0 +1,232 @@
+# netcn 工具 · netcn Tools
+
+> 度量衡、尺寸、汇率与日常工具。计算在浏览器完成，文件不上传；汇率只用在线源，全部失败时明确报错，不使用本地快照。
+> Units, sizes, exchange rates and everyday tools. Calculations run in the browser, files are never uploaded, and exchange rates fail visibly instead of using local snapshots.
+
+Canonical: https://tools.netcn.org/
+Chinese: https://tools.netcn.org/
+English: https://tools.netcn.org/en/
+Sitemap: https://tools.netcn.org/sitemap.xml
+
+## Hubs
+
+- 算钱 / Money: https://tools.netcn.org/money/ | https://tools.netcn.org/en/money/
+- 算时间 / Time: https://tools.netcn.org/time/ | https://tools.netcn.org/en/time/
+- 算身体 / Body: https://tools.netcn.org/body/ | https://tools.netcn.org/en/body/
+- 算尺寸 / 单位 / Measure: https://tools.netcn.org/units/ | https://tools.netcn.org/en/units/
+- 处理文字 / Text: https://tools.netcn.org/text/ | https://tools.netcn.org/en/text/
+- 处理图片 / PDF / 文件 / Files: https://tools.netcn.org/files/ | https://tools.netcn.org/en/files/
+- 生活 / 家居 / 烹饪 / Life: https://tools.netcn.org/life/ | https://tools.netcn.org/en/life/
+- 学习 / 办公 / 开发 / Study: https://tools.netcn.org/study/ | https://tools.netcn.org/en/study/
+- 趣味 / 随机 / Fun: https://tools.netcn.org/fun/ | https://tools.netcn.org/en/fun/
+- 检测 / Diagnostics: https://tools.netcn.org/detect/ | https://tools.netcn.org/en/detect/
+
+## Tools
+
+### 算钱 / Money
+
+- 汇率换算 / Currency Converter: https://tools.netcn.org/currency/ | https://tools.netcn.org/en/currency/
+- 汇率表 / Exchange Rate Table: https://tools.netcn.org/currency/rates/ | https://tools.netcn.org/en/currency/rates/
+- 旅行预算 / Travel Budget: https://tools.netcn.org/currency/travel-budget/ | https://tools.netcn.org/en/currency/travel-budget/
+- 贷款 / 房贷 / Loan Calculator: https://tools.netcn.org/money/loan/ | https://tools.netcn.org/en/money/loan/
+- 复利 / 存款 / Compound Interest: https://tools.netcn.org/money/compound/ | https://tools.netcn.org/en/money/compound/
+- 折扣 / 满减 / AA / Discount & Split Bill: https://tools.netcn.org/money/discount/ | https://tools.netcn.org/en/money/discount/
+- 单位价格比较 / Unit Price Compare: https://tools.netcn.org/money/unit-price/ | https://tools.netcn.org/en/money/unit-price/
+- 小费计算 / Tip Calculator: https://tools.netcn.org/money/tip/ | https://tools.netcn.org/en/money/tip/
+- 含税 / 不含税 / Tax Calculator: https://tools.netcn.org/money/tax/ | https://tools.netcn.org/en/money/tax/
+- 存款目标 / Savings Goal: https://tools.netcn.org/money/savings-goal/ | https://tools.netcn.org/en/money/savings-goal/
+- 分期付款 / Installment Calculator: https://tools.netcn.org/money/installment/ | https://tools.netcn.org/en/money/installment/
+- 年复合增长率 / CAGR Calculator: https://tools.netcn.org/money/cagr/ | https://tools.netcn.org/en/money/cagr/
+- 通胀 / 购买力 / Inflation Calculator: https://tools.netcn.org/money/inflation/ | https://tools.netcn.org/en/money/inflation/
+- ROI 投资回报率 / ROI Calculator: https://tools.netcn.org/money/roi/ | https://tools.netcn.org/en/money/roi/
+- APR / APY 换算 / APR & APY: https://tools.netcn.org/money/apr/ | https://tools.netcn.org/en/money/apr/
+- 首付与月供 / Down Payment: https://tools.netcn.org/money/down-payment/ | https://tools.netcn.org/en/money/down-payment/
+- 信用卡还款 / Debt Payoff: https://tools.netcn.org/money/debt-payoff/ | https://tools.netcn.org/en/money/debt-payoff/
+
+### 算时间 / Time
+
+- 日期间隔 / Date Difference: https://tools.netcn.org/time/date-diff/ | https://tools.netcn.org/en/time/date-diff/
+- 年龄计算 / Age Calculator: https://tools.netcn.org/time/age/ | https://tools.netcn.org/en/time/age/
+- 时区换算 / Time Zone Converter: https://tools.netcn.org/time/timezone/ | https://tools.netcn.org/en/time/timezone/
+- 会议时间 / Meeting Planner: https://tools.netcn.org/time/meeting/ | https://tools.netcn.org/en/time/meeting/
+- 倒计时 / Countdown: https://tools.netcn.org/time/countdown/ | https://tools.netcn.org/en/time/countdown/
+- Unix 时间戳 / Unix Timestamp: https://tools.netcn.org/time/timestamp/ | https://tools.netcn.org/en/time/timestamp/
+- 周数计算 / Week Number: https://tools.netcn.org/time/week/ | https://tools.netcn.org/en/time/week/
+- 一年第几天 / Day of Year: https://tools.netcn.org/time/day-of-year/ | https://tools.netcn.org/en/time/day-of-year/
+- 日期加减 / Date Add / Subtract: https://tools.netcn.org/time/date-add/ | https://tools.netcn.org/en/time/date-add/
+- 时间间隔 / Time Duration: https://tools.netcn.org/time/duration/ | https://tools.netcn.org/en/time/duration/
+- 农历/节气 / Lunar Calendar: https://tools.netcn.org/time/lunar-calendar/ | https://tools.netcn.org/en/time/lunar-calendar/
+
+### 算身体 / Body
+
+- BMI 体重指数 / BMI Calculator: https://tools.netcn.org/body/bmi/ | https://tools.netcn.org/en/body/bmi/
+- BMR / TDEE / BMR & TDEE: https://tools.netcn.org/body/bmr/ | https://tools.netcn.org/en/body/bmr/
+- 体脂率估算 / Body Fat Estimate: https://tools.netcn.org/body/body-fat/ | https://tools.netcn.org/en/body/body-fat/
+- 预产期计算 / Due Date Calculator: https://tools.netcn.org/body/pregnancy/ | https://tools.netcn.org/en/body/pregnancy/
+- 配速计算 / Pace Calculator: https://tools.netcn.org/body/pace/ | https://tools.netcn.org/en/body/pace/
+- 每日饮水 / Daily Water Intake: https://tools.netcn.org/body/water/ | https://tools.netcn.org/en/body/water/
+- 心率区间 / Heart Rate Zones: https://tools.netcn.org/body/heart-rate/ | https://tools.netcn.org/en/body/heart-rate/
+- 步数换算 / Steps Calculator: https://tools.netcn.org/body/steps/ | https://tools.netcn.org/en/body/steps/
+- 宏量营养素分配 / Macro Split: https://tools.netcn.org/body/macro/ | https://tools.netcn.org/en/body/macro/
+- 1RM 最大重量 / One-Rep Max: https://tools.netcn.org/body/one-rep-max/ | https://tools.netcn.org/en/body/one-rep-max/
+- 理想体重 / Ideal Weight: https://tools.netcn.org/body/ideal-weight/ | https://tools.netcn.org/en/body/ideal-weight/
+- 腰臀比 / Waist-to-Hip Ratio: https://tools.netcn.org/body/waist-hip/ | https://tools.netcn.org/en/body/waist-hip/
+- 睡眠周期 / Sleep Cycle: https://tools.netcn.org/body/sleep/ | https://tools.netcn.org/en/body/sleep/
+
+### 算尺寸 / 单位 / Measure
+
+- 长度换算 / Length Converter: https://tools.netcn.org/units/length/ | https://tools.netcn.org/en/units/length/
+- 面积换算 / Area Converter: https://tools.netcn.org/units/area/ | https://tools.netcn.org/en/units/area/
+- 体积换算 / Volume Converter: https://tools.netcn.org/units/volume/ | https://tools.netcn.org/en/units/volume/
+- 重量换算 / Weight Converter: https://tools.netcn.org/units/weight/ | https://tools.netcn.org/en/units/weight/
+- 温度换算 / Temperature Converter: https://tools.netcn.org/units/temperature/ | https://tools.netcn.org/en/units/temperature/
+- 速度换算 / Speed Converter: https://tools.netcn.org/units/speed/ | https://tools.netcn.org/en/units/speed/
+- 压力换算 / Pressure Converter: https://tools.netcn.org/units/pressure/ | https://tools.netcn.org/en/units/pressure/
+- 能量换算 / Energy Converter: https://tools.netcn.org/units/energy/ | https://tools.netcn.org/en/units/energy/
+- 功率换算 / Power Converter: https://tools.netcn.org/units/power/ | https://tools.netcn.org/en/units/power/
+- 油耗换算 / Fuel Economy Converter: https://tools.netcn.org/units/fuel/ | https://tools.netcn.org/en/units/fuel/
+- 时间单位换算 / Time Unit Converter: https://tools.netcn.org/units/time/ | https://tools.netcn.org/en/units/time/
+- 数据存储换算 / Data Storage Converter: https://tools.netcn.org/units/data/ | https://tools.netcn.org/en/units/data/
+- 角度换算 / Angle Converter: https://tools.netcn.org/units/angle/ | https://tools.netcn.org/en/units/angle/
+- 密度换算 / Density Converter: https://tools.netcn.org/units/density/ | https://tools.netcn.org/en/units/density/
+- 力换算 / Force Converter: https://tools.netcn.org/units/force/ | https://tools.netcn.org/en/units/force/
+- 力矩换算 / Torque Converter: https://tools.netcn.org/units/torque/ | https://tools.netcn.org/en/units/torque/
+- 男鞋尺码 / Men's Shoe Sizes: https://tools.netcn.org/sizes/shoes-men/ | https://tools.netcn.org/en/sizes/shoes-men/
+- 女鞋尺码 / Women's Shoe Sizes: https://tools.netcn.org/sizes/shoes-women/ | https://tools.netcn.org/en/sizes/shoes-women/
+- 儿童鞋码 / Kids' Shoe Sizes: https://tools.netcn.org/sizes/shoes-kids/ | https://tools.netcn.org/en/sizes/shoes-kids/
+- 男装尺码 / Men's Clothing Sizes: https://tools.netcn.org/sizes/clothing-men/ | https://tools.netcn.org/en/sizes/clothing-men/
+- 女装尺码 / Women's Clothing Sizes: https://tools.netcn.org/sizes/clothing-women/ | https://tools.netcn.org/en/sizes/clothing-women/
+- 童装尺码 / Kids' Clothing Sizes: https://tools.netcn.org/sizes/clothing-kids/ | https://tools.netcn.org/en/sizes/clothing-kids/
+- 纸张尺寸 / Paper Sizes: https://tools.netcn.org/sizes/paper/ | https://tools.netcn.org/en/sizes/paper/
+- 电视尺寸 / TV Sizes: https://tools.netcn.org/sizes/tv/ | https://tools.netcn.org/en/sizes/tv/
+- 戒指尺寸 / Ring Sizes: https://tools.netcn.org/sizes/ring/ | https://tools.netcn.org/en/sizes/ring/
+- 床垫尺寸 / Mattress Sizes: https://tools.netcn.org/sizes/mattress/ | https://tools.netcn.org/en/sizes/mattress/
+- 照片尺寸 / Photo Sizes: https://tools.netcn.org/sizes/photo/ | https://tools.netcn.org/en/sizes/photo/
+- 行李箱尺寸 / Luggage Sizes: https://tools.netcn.org/sizes/luggage/ | https://tools.netcn.org/en/sizes/luggage/
+
+### 处理文字 / Text
+
+- 字数统计 / Word & Character Count: https://tools.netcn.org/text/word-count/ | https://tools.netcn.org/en/text/word-count/
+- 大小写转换 / Case Converter: https://tools.netcn.org/text/case/ | https://tools.netcn.org/en/text/case/
+- JSON 格式化 / JSON Formatter: https://tools.netcn.org/text/json/ | https://tools.netcn.org/en/text/json/
+- JSON 与 CSV 互转 / JSON ↔ CSV: https://tools.netcn.org/text/json-csv/ | https://tools.netcn.org/en/text/json-csv/
+- Base64 编解码 / Base64 Encode / Decode: https://tools.netcn.org/text/base64/ | https://tools.netcn.org/en/text/base64/
+- URL 编解码 / URL Encode / Decode: https://tools.netcn.org/text/url/ | https://tools.netcn.org/en/text/url/
+- 哈希计算 / Hash Generator: https://tools.netcn.org/text/hash/ | https://tools.netcn.org/en/text/hash/
+- UUID 生成 / UUID Generator: https://tools.netcn.org/text/uuid/ | https://tools.netcn.org/en/text/uuid/
+- 正则测试 / Regex Tester: https://tools.netcn.org/text/regex/ | https://tools.netcn.org/en/text/regex/
+- 文本对比 / Text Diff: https://tools.netcn.org/text/diff/ | https://tools.netcn.org/en/text/diff/
+- 去除重复行 / Remove Duplicate Lines: https://tools.netcn.org/text/dedupe/ | https://tools.netcn.org/en/text/dedupe/
+- 文本排序 / Sort Lines: https://tools.netcn.org/text/sort/ | https://tools.netcn.org/en/text/sort/
+- 整理空白 / Trim Whitespace: https://tools.netcn.org/text/trim/ | https://tools.netcn.org/en/text/trim/
+- 文本反转 / Reverse Text: https://tools.netcn.org/text/reverse/ | https://tools.netcn.org/en/text/reverse/
+- URL Slug 生成 / Slug Generator: https://tools.netcn.org/text/slug/ | https://tools.netcn.org/en/text/slug/
+- Lorem Ipsum / Lorem Ipsum: https://tools.netcn.org/text/lorem/ | https://tools.netcn.org/en/text/lorem/
+- 密码生成 / Password Generator: https://tools.netcn.org/text/password/ | https://tools.netcn.org/en/text/password/
+- 密码强度 / Password Strength: https://tools.netcn.org/text/password-strength/ | https://tools.netcn.org/en/text/password-strength/
+- 罗马数字 / Roman Numerals: https://tools.netcn.org/text/roman/ | https://tools.netcn.org/en/text/roman/
+- 摩斯电码 / Morse Code: https://tools.netcn.org/text/morse/ | https://tools.netcn.org/en/text/morse/
+- 二维码生成 / QR Code Generator: https://tools.netcn.org/text/qr-code/ | https://tools.netcn.org/en/text/qr-code/
+
+### 处理图片 / PDF / 文件 / Files
+
+- 图片压缩 / Image Compressor: https://tools.netcn.org/files/image-compress/ | https://tools.netcn.org/en/files/image-compress/
+- 图片格式转换 / Image Converter: https://tools.netcn.org/files/image-convert/ | https://tools.netcn.org/en/files/image-convert/
+- 图片缩放 / Image Resizer: https://tools.netcn.org/files/image-resize/ | https://tools.netcn.org/en/files/image-resize/
+- 图片旋转与翻转 / Rotate & Flip Image: https://tools.netcn.org/files/image-rotate/ | https://tools.netcn.org/en/files/image-rotate/
+- 图片滤镜 / Image Filters: https://tools.netcn.org/files/image-filter/ | https://tools.netcn.org/en/files/image-filter/
+- 图片裁剪 / Image Cropper: https://tools.netcn.org/files/image-crop/ | https://tools.netcn.org/en/files/image-crop/
+- 图片加水印 / Image Watermark: https://tools.netcn.org/files/image-watermark/ | https://tools.netcn.org/en/files/image-watermark/
+- PDF 合并 / PDF Merge: https://tools.netcn.org/files/pdf-merge/ | https://tools.netcn.org/en/files/pdf-merge/
+- PDF 拆分 / 提取 / PDF Split / Extract: https://tools.netcn.org/files/pdf-split/ | https://tools.netcn.org/en/files/pdf-split/
+- PDF 旋转 / PDF Rotate: https://tools.netcn.org/files/pdf-rotate/ | https://tools.netcn.org/en/files/pdf-rotate/
+- PDF 删除页面 / Remove PDF Pages: https://tools.netcn.org/files/pdf-remove-pages/ | https://tools.netcn.org/en/files/pdf-remove-pages/
+- 图片转 PDF / Images to PDF: https://tools.netcn.org/files/image-to-pdf/ | https://tools.netcn.org/en/files/image-to-pdf/
+- PDF 页码 / PDF Page Numbers: https://tools.netcn.org/files/pdf-page-numbers/ | https://tools.netcn.org/en/files/pdf-page-numbers/
+- PDF 水印 / PDF Watermark: https://tools.netcn.org/files/pdf-watermark/ | https://tools.netcn.org/en/files/pdf-watermark/
+
+### 生活 / 家居 / 烹饪 / Life
+
+- 涂料用量 / Paint Calculator: https://tools.netcn.org/life/paint/ | https://tools.netcn.org/en/life/paint/
+- 电费计算 / Electricity Cost: https://tools.netcn.org/life/electricity/ | https://tools.netcn.org/en/life/electricity/
+- 油费计算 / Fuel Cost Calculator: https://tools.netcn.org/life/fuel-cost/ | https://tools.netcn.org/en/life/fuel-cost/
+- 瓷砖用量 / Tile Calculator: https://tools.netcn.org/life/tile/ | https://tools.netcn.org/en/life/tile/
+- 壁纸用量 / Wallpaper Calculator: https://tools.netcn.org/life/wallpaper/ | https://tools.netcn.org/en/life/wallpaper/
+- 地板用量 / Flooring Calculator: https://tools.netcn.org/life/floor/ | https://tools.netcn.org/en/life/floor/
+- 咖啡比例 / Coffee Ratio: https://tools.netcn.org/life/coffee/ | https://tools.netcn.org/en/life/coffee/
+- 食谱缩放 / Recipe Scaler: https://tools.netcn.org/life/recipe/ | https://tools.netcn.org/en/life/recipe/
+- 烤箱温度 / Oven Temperature: https://tools.netcn.org/life/oven/ | https://tools.netcn.org/en/life/oven/
+- 空调匹数 / BTU / AC Size (BTU): https://tools.netcn.org/life/ac-btu/ | https://tools.netcn.org/en/life/ac-btu/
+- 窗帘用料 / Curtain Fabric: https://tools.netcn.org/life/curtain/ | https://tools.netcn.org/en/life/curtain/
+- 地毯尺寸 / Rug Size: https://tools.netcn.org/life/rug/ | https://tools.netcn.org/en/life/rug/
+- 泳池水量 / 用盐 / Pool Volume: https://tools.netcn.org/life/pool/ | https://tools.netcn.org/en/life/pool/
+- 混凝土用量 / Concrete Volume: https://tools.netcn.org/life/concrete/ | https://tools.netcn.org/en/life/concrete/
+- 白噪音 / White Noise: https://tools.netcn.org/life/white-noise/ | https://tools.netcn.org/en/life/white-noise/
+- 番茄钟 / Pomodoro Timer: https://tools.netcn.org/life/pomodoro/ | https://tools.netcn.org/en/life/pomodoro/
+
+### 学习 / 办公 / 开发 / Study
+
+- 百分比计算 / Percentage Calculator: https://tools.netcn.org/study/percentage/ | https://tools.netcn.org/en/study/percentage/
+- 分数计算 / Fraction Calculator: https://tools.netcn.org/study/fraction/ | https://tools.netcn.org/en/study/fraction/
+- 基本统计 / Basic Statistics: https://tools.netcn.org/study/statistics/ | https://tools.netcn.org/en/study/statistics/
+- 进制转换 / Number Base Converter: https://tools.netcn.org/study/base/ | https://tools.netcn.org/en/study/base/
+- 下载时间 / Download Time: https://tools.netcn.org/study/download-time/ | https://tools.netcn.org/en/study/download-time/
+- 屏幕 PPI / Screen PPI: https://tools.netcn.org/study/ppi/ | https://tools.netcn.org/en/study/ppi/
+- 颜色转换 / Color Converter: https://tools.netcn.org/study/color/ | https://tools.netcn.org/en/study/color/
+- 期末成绩 / Final Grade Needed: https://tools.netcn.org/study/final-grade/ | https://tools.netcn.org/en/study/final-grade/
+- 宽高比 / Aspect Ratio: https://tools.netcn.org/study/aspect-ratio/ | https://tools.netcn.org/en/study/aspect-ratio/
+- GPA 绩点 / GPA Calculator: https://tools.netcn.org/study/gpa/ | https://tools.netcn.org/en/study/gpa/
+- 科学计数法 / Scientific Notation: https://tools.netcn.org/study/scientific/ | https://tools.netcn.org/en/study/scientific/
+- 二次方程 / Quadratic Solver: https://tools.netcn.org/study/quadratic/ | https://tools.netcn.org/en/study/quadratic/
+- 最大公约数 / 最小公倍数 / GCD & LCM: https://tools.netcn.org/study/gcd-lcm/ | https://tools.netcn.org/en/study/gcd-lcm/
+- 四舍五入 / 小数位 / Rounding: https://tools.netcn.org/study/rounding/ | https://tools.netcn.org/en/study/rounding/
+- 排列组合 / Permutations & Combinations: https://tools.netcn.org/study/permutation/ | https://tools.netcn.org/en/study/permutation/
+- 对比度检查 / Color Contrast Checker: https://tools.netcn.org/study/color-contrast/ | https://tools.netcn.org/en/study/color-contrast/
+- 调色板生成 / Color Palette: https://tools.netcn.org/study/color-palette/ | https://tools.netcn.org/en/study/color-palette/
+- CSS 渐变 / CSS Gradient: https://tools.netcn.org/study/css-gradient/ | https://tools.netcn.org/en/study/css-gradient/
+- CSS 阴影 / CSS Shadow: https://tools.netcn.org/study/css-shadow/ | https://tools.netcn.org/en/study/css-shadow/
+- CSS 圆角 / CSS Radius: https://tools.netcn.org/study/css-radius/ | https://tools.netcn.org/en/study/css-radius/
+
+### 趣味 / 随机 / Fun
+
+- 骰子 / Dice Roller: https://tools.netcn.org/fun/dice/ | https://tools.netcn.org/en/fun/dice/
+- 抛硬币 / Coin Flip: https://tools.netcn.org/fun/coin/ | https://tools.netcn.org/en/fun/coin/
+- 随机数 / Random Number: https://tools.netcn.org/fun/random-number/ | https://tools.netcn.org/en/fun/random-number/
+- 随机抽签 / Random Picker: https://tools.netcn.org/fun/picker/ | https://tools.netcn.org/en/fun/picker/
+- 星座与生肖 / Zodiac Signs: https://tools.netcn.org/fun/zodiac/ | https://tools.netcn.org/en/fun/zodiac/
+- 石头剪刀布 / Rock Paper Scissors: https://tools.netcn.org/fun/rps/ | https://tools.netcn.org/en/fun/rps/
+- 魔术八球 / Magic 8 Ball: https://tools.netcn.org/fun/magic-8/ | https://tools.netcn.org/en/fun/magic-8/
+- 彩票概率 / Lottery Odds: https://tools.netcn.org/fun/lottery/ | https://tools.netcn.org/en/fun/lottery/
+- 生日倒计时 / Birthday Countdown: https://tools.netcn.org/fun/birthday/ | https://tools.netcn.org/en/fun/birthday/
+
+### 检测 / Diagnostics
+
+- 屏幕刷新率 / Screen Refresh Rate: https://tools.netcn.org/detect/screen-refresh/ | https://tools.netcn.org/en/detect/screen-refresh/
+- 坏点检测 / Dead Pixel Test: https://tools.netcn.org/detect/screen-dead-pixel/ | https://tools.netcn.org/en/detect/screen-dead-pixel/
+- 响应时间测试 / Response Time Test: https://tools.netcn.org/detect/screen-response/ | https://tools.netcn.org/en/detect/screen-response/
+- 浏览器信息 / Browser Info: https://tools.netcn.org/detect/browser-info/ | https://tools.netcn.org/en/detect/browser-info/
+- 功能支持检测 / Feature Support: https://tools.netcn.org/detect/browser-features/ | https://tools.netcn.org/en/detect/browser-features/
+- 性能基准 / Performance Benchmark: https://tools.netcn.org/detect/browser-perf/ | https://tools.netcn.org/en/detect/browser-perf/
+- 环境光传感器 / Ambient Light Sensor: https://tools.netcn.org/detect/sensor-light/ | https://tools.netcn.org/en/detect/sensor-light/
+- 陀螺仪/加速度计 / Device Motion: https://tools.netcn.org/detect/sensor-device-motion/ | https://tools.netcn.org/en/detect/sensor-device-motion/
+- 电池状态 / Battery Status: https://tools.netcn.org/detect/sensor-battery/ | https://tools.netcn.org/en/detect/sensor-battery/
+- 网络状态 / Network Status: https://tools.netcn.org/detect/sensor-network/ | https://tools.netcn.org/en/detect/sensor-network/
+- 屏幕 DPI / Screen DPI: https://tools.netcn.org/detect/screen-dpi/ | https://tools.netcn.org/en/detect/screen-dpi/
+- 存储配额 / Storage Estimate: https://tools.netcn.org/detect/browser-storage/ | https://tools.netcn.org/en/detect/browser-storage/
+- 网络延迟测试 / Network Latency: https://tools.netcn.org/detect/net-ping/ | https://tools.netcn.org/en/detect/net-ping/
+- DNS 解析测试 / DNS Resolution: https://tools.netcn.org/detect/net-dns/ | https://tools.netcn.org/en/detect/net-dns/
+- IP 与连接信息 / IP & Connection: https://tools.netcn.org/detect/net-ipv/ | https://tools.netcn.org/en/detect/net-ipv/
+- HTTPS 与证书信息 / HTTPS & Certificate: https://tools.netcn.org/detect/net-https/ | https://tools.netcn.org/en/detect/net-https/
+- 下载速度测试 / Download Speed: https://tools.netcn.org/detect/net-speed/ | https://tools.netcn.org/en/detect/net-speed/
+- WebRTC 泄露检测 / WebRTC Leak: https://tools.netcn.org/detect/net-webrtc/ | https://tools.netcn.org/en/detect/net-webrtc/
+- 连通性检测 / Connectivity: https://tools.netcn.org/detect/net-connectivity/ | https://tools.netcn.org/en/detect/net-connectivity/
+- 帧率监测 / Frame Rate Monitor: https://tools.netcn.org/detect/perf-frame-rate/ | https://tools.netcn.org/en/detect/perf-frame-rate/
+- 内存使用 / Memory Usage: https://tools.netcn.org/detect/perf-memory/ | https://tools.netcn.org/en/detect/perf-memory/
+- 长任务监测 / Long Task Monitor: https://tools.netcn.org/detect/perf-long-task/ | https://tools.netcn.org/en/detect/perf-long-task/
+- 页面加载计时 / Page Load Timing: https://tools.netcn.org/detect/perf-nav-timing/ | https://tools.netcn.org/en/detect/perf-nav-timing/
+
+## Policies
+
+- File tools process files locally in the browser and never upload them.
+- Exchange rates come from online sources only. If every source fails, the page shows a visible failure and no conversion result.
+- Health, finance and size tools are references, not medical, investment or purchasing advice.

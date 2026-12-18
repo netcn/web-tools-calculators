@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/life/floor/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="输入铺设面积、地板长宽、损耗率和每箱片数，估算需要的地板片数和箱数。适合强化地板、实木复合和 PVC 地板；实际用量受房间形状、铺法和裁切影响。">
+  
+  <title>地板用量 | netcn 工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/life/floor/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/life/floor/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/life/floor/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/life/floor/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="地板用量 | netcn 工具">
+  <meta property="og:description" content="输入铺设面积、地板长宽、损耗率和每箱片数，估算需要的地板片数和箱数。适合强化地板、实木复合和 PVC 地板；实际用量受房间形状、铺法和裁切影响。">
+  <meta property="og:url" content="https://tools.netcn.org/life/floor/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="地板用量 | netcn 工具">
+  <meta name="twitter:description" content="输入铺设面积、地板长宽、损耗率和每箱片数，估算需要的地板片数和箱数。适合强化地板、实木复合和 PVC 地板；实际用量受房间形状、铺法和裁切影响。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"地板用量 | netcn 工具","description":"输入铺设面积、地板长宽、损耗率和每箱片数，估算需要的地板片数和箱数。适合强化地板、实木复合和 PVC 地板；实际用量受房间形状、铺法和裁切影响。","url":"https://tools.netcn.org/life/floor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"生活 / 家居 / 烹饪","item":"https://tools.netcn.org/life/"},{"@type":"ListItem","position":3,"name":"地板用量","item":"https://tools.netcn.org/life/floor/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"损耗率怎么定？","acceptedAnswer":{"@type":"Answer","text":"常规 5–8%，复杂铺法 10% 以上。"}},{"@type":"Question","name":"箱数怎么算？","acceptedAnswer":{"@type":"Answer","text":"总片数 ÷ 每箱片数，向上取整。"}},{"@type":"Question","name":"要加防潮垫吗？","acceptedAnswer":{"@type":"Answer","text":"需要另行计算防潮垫面积，通常与铺设面积相同。"}}]}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/" aria-current="page">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><a href="/life/">生活 / 家居 / 烹饪</a><span class="sep">/</span><span>地板用量</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">计算器</p>
+  <h1>地板用量</h1>
+  <p class="lead">输入铺设面积、地板长宽、损耗率和每箱片数，估算需要的地板片数和箱数。适合强化地板、实木复合和 PVC 地板；实际用量受房间形状、铺法和裁切影响。</p>
+  <div class="meta-row"><span class="chip">本地计算</span><span class="chip">不上传</span><span class="chip">更新 2026-12-07</span></div>
+</header>
+<div class="calc-warning">生活提示：结果仅供参考，不构成专业意见；装修、工程、饮食等实际决策请遵循当地规范、原始资料并咨询有资质专业人士。</div>
+<div class="tool-layout">
+  <section class="card card-pad calc-card" data-calc-tool="floor">
+  <div class="card-kicker">计算器</div>
+  <h2>估算地板数量</h2>
+  <div class="calc-form cols-2">
+    <div class="field"><label for="floorArea">铺设面积（m²）</label><div class="input-row"><input id="floorArea" type="number" inputmode="decimal" min="0.1" step="0.1" value="50"></div></div>
+    <div class="field"><label for="floorL">地板长（cm）</label><div class="input-row"><input id="floorL" type="number" inputmode="decimal" min="1" step="0.1" value="121"></div></div>
+    <div class="field"><label for="floorW">地板宽（cm）</label><div class="input-row"><input id="floorW" type="number" inputmode="decimal" min="1" step="0.1" value="19"></div></div>
+    <div class="field"><label for="floorWaste">损耗率（%）</label><div class="input-row"><input id="floorWaste" type="number" inputmode="decimal" min="0" step="1" value="8"></div></div>
+    <div class="field"><label for="floorPerBox">每箱片数</label><div class="input-row"><input id="floorPerBox" type="number" inputmode="decimal" min="1" step="1" value="8"></div></div>
+  </div>
+  <div class="calc-error" id="floorError" hidden></div>
+  <div class="calc-result">
+    <div class="calc-big"><strong id="floorPlanks">—</strong><span>片</span></div>
+    <div class="calc-stats">
+      <div><span>箱数</span><strong id="floorBoxes">—</strong></div>
+      <div><span>含损耗面积</span><strong id="floorCoverage">—</strong></div>
+      <div><span>单片面积</span><strong id="floorOneArea">—</strong></div>
+    </div>
+  </div>
+  <script type="application/json" id="calc-config">{"tool":"floor"}</script>
+</section>
+  <aside class="side-stack"><section class="card card-pad"><div class="card-kicker">说明</div><h2>使用提示</h2><p>常规铺法留 5–8% 损耗，人字拼、斜铺和异形房间需要 10% 以上。地板按箱卖，箱数向上取整；安装前让地板适应室内温湿度，并保留几片备用。</p></section><section class="card card-pad"><div class="card-kicker">来源</div><h2>数据依据</h2><ul class="source-list"><li>flooring installation conventions</li></ul></section></aside>
+</div>
+<div class="content-grid">
+  <section class="card content-card"><div class="card-kicker">怎么算</div><h2>使用提示</h2><p>常规铺法留 5–8% 损耗，人字拼、斜铺和异形房间需要 10% 以上。地板按箱卖，箱数向上取整；安装前让地板适应室内温湿度，并保留几片备用。</p></section>
+  <section class="card content-card faq"><div class="card-kicker">常见问题</div><h2>你可能还想问</h2><div class="faq"><details open>
+  <summary>损耗率怎么定？</summary>
+  <p>常规 5–8%，复杂铺法 10% 以上。</p>
+</details><details>
+  <summary>箱数怎么算？</summary>
+  <p>总片数 ÷ 每箱片数，向上取整。</p>
+</details><details>
+  <summary>要加防潮垫吗？</summary>
+  <p>需要另行计算防潮垫面积，通常与铺设面积相同。</p>
+</details></div></section>
+</div>
+<div class="related-grid"><a class="related-link" href="/life/paint/"><span>涂料用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/electricity/"><span>电费计算</span><span class="code">CALC</span></a><a class="related-link" href="/life/fuel-cost/"><span>油费计算</span><span class="code">CALC</span></a><a class="related-link" href="/life/tile/"><span>瓷砖用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/wallpaper/"><span>壁纸用量</span><span class="code">CALC</span></a><a class="related-link" href="/life/coffee/"><span>咖啡比例</span><span class="code">CALC</span></a><a class="related-link" href="/life/recipe/"><span>食谱缩放</span><span class="code">CALC</span></a><a class="related-link" href="/life/oven/"><span>烤箱温度</span><span class="code">CALC</span></a><a class="related-link" href="/life/ac-btu/"><span>空调匹数 / BTU</span><span class="code">CALC</span></a><a class="related-link" href="/life/curtain/"><span>窗帘用料</span><span class="code">CALC</span></a></div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/calc-core.js?v=20261218a2"></script>
+<script src="/assets/calc-tools.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-alt-href="/en/search/">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <script>try{localStorage.setItem('lang','zh');document.cookie='ncn_lang=zh;path=/;max-age=31536000;samesite=lax';}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="按名称或别名搜索全部 netcn 工具，或按 Hub 浏览全部工具。">
+  <meta name="robots" content="noindex, follow">
+  <title>搜索工具</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0e7490">
+  <meta name="application-name" content="netcn 工具">
+  <link rel="canonical" href="https://tools.netcn.org/search/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tools.netcn.org/search/">
+  <link rel="alternate" hreflang="en" href="https://tools.netcn.org/en/search/">
+  <link rel="alternate" hreflang="x-default" href="https://tools.netcn.org/search/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="netcn 工具">
+  <meta property="og:title" content="搜索工具">
+  <meta property="og:description" content="按名称或别名搜索全部 netcn 工具，或按 Hub 浏览全部工具。">
+  <meta property="og:url" content="https://tools.netcn.org/search/">
+  <meta property="og:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="搜索工具">
+  <meta name="twitter:description" content="按名称或别名搜索全部 netcn 工具，或按 Hub 浏览全部工具。">
+  <meta name="twitter:image" content="https://tools.netcn.org/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/tools.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+  <script src="/shell/shell.js?v=20261218a2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"}]}</script>
+</head>
+<body class="tools-page">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <form class="nc-search has-icon" action="/search/" method="get">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
+  </form>
+  <div class="nc-tools">
+    <a class="nc-tool" href="/about/">关于</a>
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="工具分类"><div class="nc-subnav-inner">
+<a href="/money/">算钱</a><a href="/time/">算时间</a><a href="/body/">算身体</a><a href="/units/">算尺寸 / 单位</a><a href="/sizes/">尺码</a><a href="/text/">处理文字</a><a href="/files/">图片 / PDF</a><a href="/life/">生活 / 家居</a><a href="/study/">学习 / 办公</a><a href="/fun/">趣味 / 随机</a><a href="/detect/">检测</a>
+</div></nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="面包屑">
+<a href="/">首页</a><span class="sep">/</span><span>搜索</span>
+</nav>
+<header class="page-head">
+  <p class="kicker">搜索</p>
+  <h1>搜索工具</h1>
+  <p class="lead">按工具名、别名或常见问句搜索；没有输入关键词时，可直接按 Hub 浏览全部工具。</p>
+  
+</header>
+<form class="search-box" action="/search/" method="get"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="searchInput" type="search" name="q" placeholder="搜索工具..." aria-label="搜索"><button class="search-go" type="submit">搜索</button></form>
+<p class="search-hint" id="searchStatus">下方可直接按分类浏览全部工具，输入关键词即可搜索。</p>
+<div class="tool-grid" id="searchResults" aria-live="polite"></div>
+<div class="empty-state" id="searchEmpty"><strong>没有找到匹配的工具</strong><span>试试更短的关键词，或清空搜索按分类浏览。</span></div>
+<div class="search-browse" id="searchBrowse">
+<section class="search-browse-group" id="searchPopular">
+  <div class="section-head"><div><p class="kicker">常用</p><h2>常用工具</h2></div><p>先从最常用的一批工具开始。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/units/length/">
+  <h3>长度换算</h3><p>英寸、厘米、米、英尺、市尺、港尺、台尺等互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/weight/">
+  <h3>重量换算</h3><p>公斤、市斤、台斤、港斤、磅、盎司、英石、吨、克拉互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/temperature/">
+  <h3>温度换算</h3><p>摄氏度、华氏度、开尔文互换，使用精确公式。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/shoes-men/">
+  <h3>男鞋尺码</h3><p>EU、US、UK、JP、CN 男鞋尺码对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/currency/">
+  <h3>汇率换算</h3><p>10 个常用币种互换，在线参考价，失败即报错。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/loan/">
+  <h3>贷款 / 房贷</h3><p>计算月供、总利息和还款计划，支持等额本息与等额本金。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/compound/">
+  <h3>复利 / 存款</h3><p>计算初始存款、每月定投的复利终值和利息。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/bmi/">
+  <h3>BMI 体重指数</h3><p>按身高体重计算 BMI，并给出中国成人参考范围。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/date-diff/">
+  <h3>日期间隔</h3><p>计算两个日期之间的天数、周数、月数和工作日。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/age/">
+  <h3>年龄计算</h3><p>按出生日期计算周岁、总天数和下次生日。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/word-count/">
+  <h3>字数统计</h3><p>统计中英文字数、字符数、行数和阅读时长。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/json/">
+  <h3>JSON 格式化</h3><p>JSON 格式化、压缩和语法校验，全部在本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/base64/">
+  <h3>Base64 编解码</h3><p>UTF-8 文本与 Base64 字符串互转，本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section>
+<section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/money/">算钱</a></h2></div><p>汇率、汇率表、旅行预算、贷款、复利、折扣、单位价格、通胀、ROI、APR、首付与还款。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/currency/">
+  <h3>汇率换算</h3><p>10 个常用币种互换，在线参考价，失败即报错。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/currency/rates/">
+  <h3>汇率表</h3><p>以任一币种为基准，一次查看 10 个常用币种的参考汇率。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/currency/travel-budget/">
+  <h3>旅行预算</h3><p>把每日预算、天数和固定费用换算成出发地货币。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/loan/">
+  <h3>贷款 / 房贷</h3><p>计算月供、总利息和还款计划，支持等额本息与等额本金。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/compound/">
+  <h3>复利 / 存款</h3><p>计算初始存款、每月定投的复利终值和利息。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/discount/">
+  <h3>折扣 / 满减 / AA</h3><p>计算折扣、优惠券后的实付、节省金额和人均分摊。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/unit-price/">
+  <h3>单位价格比较</h3><p>比较两个商品的单位价格，找出更便宜的一个。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/tip/">
+  <h3>小费计算</h3><p>按账单金额、小费比例和人数算小费与人均。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/tax/">
+  <h3>含税 / 不含税</h3><p>在含税价和不含税价之间换算税额。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/savings-goal/">
+  <h3>存款目标</h3><p>按当前存款、每月存入和利率估算达标时间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/installment/">
+  <h3>分期付款</h3><p>按分期金额、期数和月费率估算月供与总手续费。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/cagr/">
+  <h3>年复合增长率</h3><p>按期初、期末和年数计算年复合增长率。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/inflation/">
+  <h3>通胀 / 购买力</h3><p>按年平均通胀率计算未来物价或现在货币的购买力。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/roi/">
+  <h3>ROI 投资回报率</h3><p>计算投资利润、ROI 和年化回报率。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/apr/">
+  <h3>APR / APY 换算</h3><p>把名义年利率换算成实际年利率 APY，并显示每期利率。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/down-payment/">
+  <h3>首付与月供</h3><p>按房价、首付比例、利率和期限计算首付、贷款和月供。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/money/debt-payoff/">
+  <h3>信用卡还款</h3><p>按月还款额估算还清欠款所需月数和总利息。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/time/">算时间</a></h2></div><p>日期差、年龄、倒计时、时区、会议、时间戳和工作日。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/time/date-diff/">
+  <h3>日期间隔</h3><p>计算两个日期之间的天数、周数、月数和工作日。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/age/">
+  <h3>年龄计算</h3><p>按出生日期计算周岁、总天数和下次生日。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/timezone/">
+  <h3>时区换算</h3><p>在两个时区之间换算日期和时间，自动处理夏令时。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/meeting/">
+  <h3>会议时间</h3><p>一次查看 10 个城市的当地时间，找出适合开会的小时。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/countdown/">
+  <h3>倒计时</h3><p>实时倒计时到指定日期时间，也可以查看已经过去多久。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/timestamp/">
+  <h3>Unix 时间戳</h3><p>Unix 秒/毫秒时间戳与本地、UTC 日期时间互转。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/week/">
+  <h3>周数计算</h3><p>按 ISO 8601 计算日期属于第几周，以及周起止日期。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/day-of-year/">
+  <h3>一年第几天</h3><p>查看日期是一年第几天、还剩多少天和全年进度。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/date-add/">
+  <h3>日期加减</h3><p>在指定日期上加减年、月、周、天。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/duration/">
+  <h3>时间间隔</h3><p>计算两个日期时间之间的小时、分钟和天数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/time/lunar-calendar/">
+  <h3>农历/节气</h3><p>农历日期、节气、生肖/干支查询；只做农历，不做法定节假日。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/body/">算身体</a></h2></div><p>BMI、基础代谢、体脂、孕期、配速、饮水、睡眠、宏量营养、1RM、理想体重和腰臀比。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/body/bmi/">
+  <h3>BMI 体重指数</h3><p>按身高体重计算 BMI，并给出中国成人参考范围。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/bmr/">
+  <h3>BMR / TDEE</h3><p>用 Mifflin-St Jeor 公式估算基础代谢和每日总消耗。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/body-fat/">
+  <h3>体脂率估算</h3><p>用美国海军围度公式估算体脂率、脂肪量和瘦体重。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/pregnancy/">
+  <h3>预产期计算</h3><p>按末次月经和周期长度估算预产期、当前孕周和剩余天数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/pace/">
+  <h3>配速计算</h3><p>按距离和时间计算配速、时速和每公里分段。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/water/">
+  <h3>每日饮水</h3><p>按体重、运动量和气候估算每日饮水范围。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/heart-rate/">
+  <h3>心率区间</h3><p>按年龄和静息心率估算最大心率和五个训练区间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/steps/">
+  <h3>步数换算</h3><p>把步数换算成距离、时间和估算消耗。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/macro/">
+  <h3>宏量营养素分配</h3><p>按每日热量和比例计算蛋白质、碳水、脂肪的克数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/one-rep-max/">
+  <h3>1RM 最大重量</h3><p>用重量和次数估算 1RM，并给出训练百分比表。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/ideal-weight/">
+  <h3>理想体重</h3><p>按身高和性别用四种公式估算理想体重，并给出健康 BMI 范围。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/waist-hip/">
+  <h3>腰臀比</h3><p>用腰围和臀围计算腰臀比，并按 WHO 阈值提示风险。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/body/sleep/">
+  <h3>睡眠周期</h3><p>按 90 分钟睡眠周期倒推入睡或起床时间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/units/">算尺寸 / 单位</a></h2></div><p>长度、面积、体积、重量、温度、速度、压力、能量、功率、油耗、时间和数据存储，以及鞋码、服装、纸张、电视、戒指、床垫、照片和行李箱尺寸。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/units/length/">
+  <h3>长度换算</h3><p>英寸、厘米、米、英尺、市尺、港尺、台尺等互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/area/">
+  <h3>面积换算</h3><p>平方米、亩、坪、英亩、公顷、平方英尺互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/volume/">
+  <h3>体积换算</h3><p>升、毫升、美制/英制加仑、品脱、杯、液盎司互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/weight/">
+  <h3>重量换算</h3><p>公斤、市斤、台斤、港斤、磅、盎司、英石、吨、克拉互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/temperature/">
+  <h3>温度换算</h3><p>摄氏度、华氏度、开尔文互换，使用精确公式。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/speed/">
+  <h3>速度换算</h3><p>km/h、mph、m/s、节、ft/s 互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/pressure/">
+  <h3>压力换算</h3><p>帕、千帕、兆帕、巴、psi、大气压、毫米汞柱互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/energy/">
+  <h3>能量换算</h3><p>焦耳、卡、千卡、瓦时、千瓦时、BTU、电子伏特互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/power/">
+  <h3>功率换算</h3><p>瓦、千瓦、兆瓦、公制马力、机械马力、BTU/h 互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/fuel/">
+  <h3>油耗换算</h3><p>L/100km、km/L、美国 MPG、英国 MPG 互换（倒数关系）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/time/">
+  <h3>时间单位换算</h3><p>秒、分、时、天、周、平均月/年互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/data/">
+  <h3>数据存储换算</h3><p>bit、byte、KB/KiB、MB/MiB、GB/GiB、TB/TiB 互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/angle/">
+  <h3>角度换算</h3><p>度、弧度、百分度、角分、角秒和转互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/density/">
+  <h3>密度换算</h3><p>kg/m³、g/cm³、g/L、kg/L、lb/ft³ 和 lb/in³ 互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/force/">
+  <h3>力换算</h3><p>牛顿、千牛、公斤力、磅力、达因和公吨力互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/units/torque/">
+  <h3>力矩换算</h3><p>牛顿米、公斤力米、磅力英尺和磅力英寸互换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/shoes-men/">
+  <h3>男鞋尺码</h3><p>EU、US、UK、JP、CN 男鞋尺码对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/shoes-women/">
+  <h3>女鞋尺码</h3><p>EU、US、UK、JP、CN 女鞋尺码对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/shoes-kids/">
+  <h3>儿童鞋码</h3><p>EU、US、UK、JP、CN 儿童鞋码对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/clothing-men/">
+  <h3>男装尺码</h3><p>中国、EU、US、UK 男装尺码与身体测量参考。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/clothing-women/">
+  <h3>女装尺码</h3><p>中国、EU、US、UK 女装尺码与身体测量参考。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/clothing-kids/">
+  <h3>童装尺码</h3><p>按身高、胸围、腰围参考的童装尺码。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/paper/">
+  <h3>纸张尺寸</h3><p>A/B/C 系列、Letter、Legal、照片尺寸对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/tv/">
+  <h3>电视尺寸</h3><p>电视/显示器对角线、宽高和观看距离参考。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/ring/">
+  <h3>戒指尺寸</h3><p>美码、英码、欧码、港码和日码戒指尺寸对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/mattress/">
+  <h3>床垫尺寸</h3><p>中国、美国、英国和欧洲床垫尺寸对照。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/photo/">
+  <h3>照片尺寸</h3><p>证件照、一寸/二寸、3R–8R 尺寸与 300 dpi 像素参考。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/sizes/luggage/">
+  <h3>行李箱尺寸</h3><p>16–32 寸行李箱三边、容量和登机参考。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/text/">处理文字</a></h2></div><p>字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/text/word-count/">
+  <h3>字数统计</h3><p>统计中英文字数、字符数、行数和阅读时长。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/case/">
+  <h3>大小写转换</h3><p>英文大写、小写、标题格式和句首大写转换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/json/">
+  <h3>JSON 格式化</h3><p>JSON 格式化、压缩和语法校验，全部在本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/json-csv/">
+  <h3>JSON 与 CSV 互转</h3><p>在 JSON 对象数组和 CSV 表格之间双向转换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/base64/">
+  <h3>Base64 编解码</h3><p>UTF-8 文本与 Base64 字符串互转，本地完成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/url/">
+  <h3>URL 编解码</h3><p>对 URL 参数和文本做百分号编码或解码。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/hash/">
+  <h3>哈希计算</h3><p>计算文本的 SHA-1/SHA-256/SHA-384/SHA-512 摘要。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/uuid/">
+  <h3>UUID 生成</h3><p>批量生成随机 UUID v4，可复制或下载。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/regex/">
+  <h3>正则测试</h3><p>测试 JavaScript 正则表达式并高亮匹配结果。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/diff/">
+  <h3>文本对比</h3><p>逐行比较两段文本，标出新增、删除和相同行。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/dedupe/">
+  <h3>去除重复行</h3><p>删除文本中的重复行，保留首次出现。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/sort/">
+  <h3>文本排序</h3><p>按字母、数字、长度或倒序排列文本行。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/trim/">
+  <h3>整理空白</h3><p>删除行首尾空格、空行和多余空格。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/reverse/">
+  <h3>文本反转</h3><p>反转字符、单词或行顺序。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/slug/">
+  <h3>URL Slug 生成</h3><p>把标题转成小写、连字符分隔的 URL slug。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/lorem/">
+  <h3>Lorem Ipsum</h3><p>生成 Lorem Ipsum 占位文本，用于排版测试。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/password/">
+  <h3>密码生成</h3><p>生成指定长度和字符集的随机密码。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/password-strength/">
+  <h3>密码强度</h3><p>估算密码熵和暴力破解时间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/roman/">
+  <h3>罗马数字</h3><p>阿拉伯数字与罗马数字互转。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/morse/">
+  <h3>摩斯电码</h3><p>英文和数字与摩斯电码互转。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/text/qr-code/">
+  <h3>二维码生成</h3><p>本地生成二维码，PNG/SVG 下载；jsQR 自解码验证。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/files/">处理图片 / PDF / 文件</a></h2></div><p>图片压缩、格式转换、缩放、旋转、滤镜，以及 PDF 合并、拆分、旋转、删除页面和图片转 PDF。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/files/image-compress/">
+  <h3>图片压缩</h3><p>在浏览器本地压缩 JPG、PNG、WebP，可调质量和最大宽度。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-convert/">
+  <h3>图片格式转换</h3><p>在 JPG、PNG、WebP 之间本地转换，支持质量调节。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-resize/">
+  <h3>图片缩放</h3><p>按像素调整图片宽高，可锁定比例并导出。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-rotate/">
+  <h3>图片旋转与翻转</h3><p>本地旋转 90°/180°/270° 或水平、垂直翻转图片。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-filter/">
+  <h3>图片滤镜</h3><p>本地应用黑白、复古、反色、亮度对比度滤镜。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-crop/">
+  <h3>图片裁剪</h3><p>按 1:1、4:3、16:9 等比例居中裁剪图片。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-watermark/">
+  <h3>图片加水印</h3><p>在图片上添加文字水印，可调位置、透明度和大小。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-merge/">
+  <h3>PDF 合并</h3><p>在浏览器本地按顺序合并多个 PDF，文件不上传。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-split/">
+  <h3>PDF 拆分 / 提取</h3><p>按页码范围提取 PDF 页面，生成新的 PDF。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-rotate/">
+  <h3>PDF 旋转</h3><p>将 PDF 所有页面旋转 90°、180° 或 270° 并下载。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-remove-pages/">
+  <h3>PDF 删除页面</h3><p>按页码删除 PDF 页面，生成新的 PDF 文件。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/image-to-pdf/">
+  <h3>图片转 PDF</h3><p>把多张 JPG、PNG、WebP 图片按顺序合成一个 PDF。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-page-numbers/">
+  <h3>PDF 页码</h3><p>给 PDF 每页添加页码，可设起始页和位置。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/files/pdf-watermark/">
+  <h3>PDF 水印</h3><p>给 PDF 每页添加斜向文字水印。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/life/">生活 / 家居 / 烹饪</a></h2></div><p>涂料、瓷砖、壁纸、地板、电费、油耗、食谱缩放、烤箱温度、咖啡比例、空调、窗帘、地毯、泳池和混凝土。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/life/paint/">
+  <h3>涂料用量</h3><p>按房间尺寸、涂刷遍数和涂布率估算墙漆用量与桶数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/electricity/">
+  <h3>电费计算</h3><p>按电器功率、使用时长和电价估算耗电与电费。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/fuel-cost/">
+  <h3>油费计算</h3><p>按里程、百公里油耗和油价估算油费和每公里成本。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/tile/">
+  <h3>瓷砖用量</h3><p>按面积、瓷砖尺寸和损耗估算瓷砖数量和箱数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/wallpaper/">
+  <h3>壁纸用量</h3><p>按墙面面积、卷规格和损耗估算壁纸卷数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/floor/">
+  <h3>地板用量</h3><p>按面积、地板规格和损耗估算片数与箱数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/coffee/">
+  <h3>咖啡比例</h3><p>按咖啡粉量和粉水比计算注水量与杯数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/recipe/">
+  <h3>食谱缩放</h3><p>按份数比例缩放食材用量，保留单位。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/oven/">
+  <h3>烤箱温度</h3><p>在摄氏、华氏、燃气档位和热风炉之间换算烤箱温度。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/ac-btu/">
+  <h3>空调匹数 / BTU</h3><p>按房间面积、层高、楼层、朝向和人数估算空调制冷量。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/curtain/">
+  <h3>窗帘用料</h3><p>按窗宽、褶皱倍数和布幅计算窗帘幅数和用料。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/rug/">
+  <h3>地毯尺寸</h3><p>按房间尺寸和覆盖率推荐地毯尺寸和标准规格。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/pool/">
+  <h3>泳池水量 / 用盐</h3><p>按泳池形状和深度计算水量、吨位和用盐量。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/concrete/">
+  <h3>混凝土用量</h3><p>按尺寸和损耗估算混凝土体积、水泥袋数、沙和石子。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/white-noise/">
+  <h3>白噪音</h3><p>本地生成白噪音/粉红/棕色噪音，助眠与专注；无音频文件、不上传。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/life/pomodoro/">
+  <h3>番茄钟</h3><p>番茄工作法计时器：25/5、50/10、自定义；结束提示音本地生成。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/study/">学习 / 办公 / 开发</a></h2></div><p>百分比、分数、统计、GPA、进制、科学计数法、二次方程、公约数、排列组合、屏幕/PPI、下载时间、颜色和开发工具。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/study/percentage/">
+  <h3>百分比计算</h3><p>计算百分数、占比和增减幅，三种常用模式。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/fraction/">
+  <h3>分数计算</h3><p>分数约分、转小数和百分比。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/statistics/">
+  <h3>基本统计</h3><p>计算数量、总和、平均值、中位数、极值和样本标准差。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/base/">
+  <h3>进制转换</h3><p>在二进制、八进制、十进制和十六进制之间转换。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/download-time/">
+  <h3>下载时间</h3><p>按文件大小和网络速度估算下载时间。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/ppi/">
+  <h3>屏幕 PPI</h3><p>按分辨率和屏幕对角线计算像素密度。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/color/">
+  <h3>颜色转换</h3><p>HEX、RGB 和 HSL 颜色值互转，并显示色块。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/final-grade/">
+  <h3>期末成绩</h3><p>按当前成绩和目标，计算期末需要考多少分。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/aspect-ratio/">
+  <h3>宽高比</h3><p>计算宽高比，并按比例换算目标尺寸。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/gpa/">
+  <h3>GPA 绩点</h3><p>按课程学分和等级计算 4.0 制 GPA。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/scientific/">
+  <h3>科学计数法</h3><p>把数字转成科学计数法、E 表示和工程计数法。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/quadratic/">
+  <h3>二次方程</h3><p>解 ax²+bx+c=0，显示判别式、根和顶点。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/gcd-lcm/">
+  <h3>最大公约数 / 最小公倍数</h3><p>计算两个整数的最大公约数、最小公倍数和质因数分解。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/rounding/">
+  <h3>四舍五入 / 小数位</h3><p>按指定小数位和舍入规则处理数字。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/permutation/">
+  <h3>排列组合</h3><p>计算排列数、组合数和阶乘。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/color-contrast/">
+  <h3>对比度检查</h3><p>检查前景色与背景色的对比度是否符合 WCAG AA/AAA 标准。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/color-palette/">
+  <h3>调色板生成</h3><p>调色板生成</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/css-gradient/">
+  <h3>CSS 渐变</h3><p>CSS 渐变</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/css-shadow/">
+  <h3>CSS 阴影</h3><p>CSS 阴影</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/study/css-radius/">
+  <h3>CSS 圆角</h3><p>CSS 圆角</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/fun/">趣味 / 随机</a></h2></div><p>骰子、硬币、随机数、抽签、转盘、星座、生肖、猜拳、魔术八球、彩票概率和生日倒计时。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/fun/dice/">
+  <h3>骰子</h3><p>掷 1–10 个多面骰，显示点数和总和。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/coin/">
+  <h3>抛硬币</h3><p>抛 1–100 枚硬币，统计正面和反面数量。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/random-number/">
+  <h3>随机数</h3><p>生成指定范围和数量的随机整数，可去重。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/picker/">
+  <h3>随机抽签</h3><p>从粘贴的名单中随机抽取一个或多个选项。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/zodiac/">
+  <h3>星座与生肖</h3><p>按出生日期查西方星座和中国生肖。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/rps/">
+  <h3>石头剪刀布</h3><p>和电脑玩石头剪刀布，记录胜负平比分。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/magic-8/">
+  <h3>魔术八球</h3><p>输入问题，摇一摇得到随机答案。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/lottery/">
+  <h3>彩票概率</h3><p>计算从 n 个号码中选 k 个、命中 m 个的概率。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/fun/birthday/">
+  <h3>生日倒计时</h3><p>计算距离下次生日的天数、星期和将满年龄。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section><section class="search-browse-group">
+  <div class="section-head"><div><p class="kicker">分类</p><h2><a href="/detect/">检测</a></h2></div><p>屏幕、浏览器、传感器与网络检测：刷新率、坏点、功能支持、性能基准，全部本地运行。</p></div>
+  <div class="tool-grid"><a class="tool-card" href="/detect/screen-refresh/">
+  <h3>屏幕刷新率</h3><p>用 requestAnimationFrame 实测当前屏幕刷新率（Hz）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/screen-dead-pixel/">
+  <h3>坏点检测</h3><p>纯色全屏检查屏幕坏点、亮点与暗点。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/screen-response/">
+  <h3>响应时间测试</h3><p>滚动条纹测屏幕响应时间（视觉估测拖影程度）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-info/">
+  <h3>浏览器信息</h3><p>查看浏览器、内核、操作系统、语言、屏幕与硬件并发数。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-features/">
+  <h3>功能支持检测</h3><p>检测 WebGL/WebGPU/WebRTC/Service Worker 等关键 API 支持情况。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-perf/">
+  <h3>性能基准</h3><p>轻量 JS 基准：整数/浮点运算、字符串、数组操作耗时对比。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-light/">
+  <h3>环境光传感器</h3><p>读取设备环境光传感器照度（lux），支持的设备实时显示。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-device-motion/">
+  <h3>陀螺仪/加速度计</h3><p>读取设备陀螺仪与加速度计数据（倾角、旋转、加速度）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-battery/">
+  <h3>电池状态</h3><p>读取电池电量、充电状态与估计时长（Battery Status API）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/sensor-network/">
+  <h3>网络状态</h3><p>显示在线状态、连接类型与下行估算（Network Information API）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/screen-dpi/">
+  <h3>屏幕 DPI</h3><p>计算屏幕物理 DPI/PPI（需要输入屏幕物理尺寸）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/browser-storage/">
+  <h3>存储配额</h3><p>查看浏览器存储配额与已用空间（StorageManager.estimate）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-ping/">
+  <h3>网络延迟测试</h3><p>对公开端点发请求测网络延迟（失败显式降级）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-dns/">
+  <h3>DNS 解析测试</h3><p>用 DNS-over-HTTPS 公开接口测域名解析。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-ipv/">
+  <h3>IP 与连接信息</h3><p>查询公网 IP、连接类型与运营商信息（公开 API）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-https/">
+  <h3>HTTPS 与证书信息</h3><p>查看当前页面的 HTTPS 状态与证书信息。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-speed/">
+  <h3>下载速度测试</h3><p>下载公开测试文件测下载速度（失败显式降级）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-webrtc/">
+  <h3>WebRTC 泄露检测</h3><p>检测 WebRTC 是否暴露本机/内网 IP。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/net-connectivity/">
+  <h3>连通性检测</h3><p>检测多个公开端点连通性，汇总网络可达性。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-frame-rate/">
+  <h3>帧率监测</h3><p>实时监测页面渲染帧率（FPS）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-memory/">
+  <h3>内存使用</h3><p>监测 JS 堆内存使用（Chrome/Edge 支持时）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-long-task/">
+  <h3>长任务监测</h3><p>监测超过 50ms 的长任务（PerformanceObserver）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a><a class="tool-card" href="/detect/perf-nav-timing/">
+  <h3>页面加载计时</h3><p>显示页面导航计时（DNS/TCP/首字节/渲染完成）。</p>
+  <div class="tool-foot"><span class="badge live">可用</span><span class="tool-arrow">→</span></div>
+</a></div>
+</section>
+</div>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点">
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+  </nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site">工具站 · 本地计算</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/tools.js?v=20261218a2"></script>
+<script src="/assets/search.js?v=20261218a2"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+</body>
+</html>
